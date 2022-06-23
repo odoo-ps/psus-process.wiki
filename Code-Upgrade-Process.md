@@ -7,7 +7,7 @@ SAAS
 * The code for the modules might also be in more than one branch (there could be one branch per module)
 * If the code is in more than one branch, keep the latest code of every particular module. **ADVISE:** Merge them into one unique branch for that customer in that version.
 * For upgrades from SAAS to SAAS: 
-If the branch is on **/odoo/ps-custom** move it to **/odoo-ps/psbe-custom**.Example on how to do it [here](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#transfert-branch-from-ps-cutom-to-new-repo).
+If the branch is on **/odoo/ps-custom** move it to **/odoo-ps/psbe-custom**.Example on how to do it [here](https://github.com/odoo-ps/psus-process/wiki/Transfer-branch-from-ps-custom-to-psus-custom).
 * For upgrades from SAAS to SH: Follow [this steps](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#test-phase) to move the branch into a new repo and create the new SH project.
 
 SH
