@@ -18,7 +18,7 @@ git checkout <branch_to_copy>
 4. Change the remote url to your new repo
 
 ```
-git remote set-url origin git@github.com:odoo-ps/git@github.com:odoo-ps/psus-custom.git
+git remote set-url origin git@github.com:odoo-ps/psus-custom.git
 ```
 5. Push the branch on your new repo
 
