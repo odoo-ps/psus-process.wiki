@@ -1,5 +1,24 @@
-Steps related to Custom Code Migration
+### Find the code of the project
 
+SAAS
+
+* The code should either be on [odoo-ps/psus-custom](https://github.com/odoo-ps/psus-custom) or [odoo/ps-custom](https://github.com/odoo/ps-custom)
+* Look for a branch with the version and name of the customer (there might be more than one branch for the same customer)
+* The code for the modules might also be in more than one branch (there could be one branch per module)
+* If the code is in more than one branch, keep the latest code of every particular module. **ADVISE:** Merge them into one unique branch for that customer in that version.
+* For upgrades from SAAS to SAAS: 
+If the branch is on **/odoo/ps-custom** move it to **/odoo-ps/psbe-custom**.Example on how to do it [here](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#transfert-branch-from-ps-cutom-to-new-repo).
+* For upgrades from SAAS to SH: Follow [this steps](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#test-phase) to move the branch into a new repo and create the new SH project.
+
+SH
+* The code should be on a repo in https://github.com/odoo-ps
+You can find it on the Odoo SH project page.
+* For projects moved from SAAS to SH without migrating their modules, some/all of the code could still be on [odoo-ps/psus-custom](https://github.com/odoo-ps/psus-custom) or [odoo/ps-custom](https://github.com/odoo/ps-custom)
+> **Recommendations**
+> 
+> For SH projects, clean the repo branches as much as possible.
+> * Remove already merged dev branches.
+> * Make staging branches ISO prod when nocessary.
 1. Make sure there is no ongoing development exists in _PSUS - Tech Quickstart_ for customer.
 2. Gather all the information about the project.
     * Get details of SH/Saas instance.
