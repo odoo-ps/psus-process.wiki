@@ -161,6 +161,83 @@ There are multiple ways to check
 4. Give the Zip to the Partner to test
 5. Repeat from 1 until Customer approves Development
 
+## Script Development Process
+### SaaS Script Development Process
+1. Access Customers database through support page
+   - add “/_odoo/support”
+      - ex: customer-database.odoo.com/_odoo/support
+   - TODO: add screenshot
+2. Create a duplicate(trial) database
+   - (Optional) Name it with “customer-dev-testing” or something similar
+3. Log into the new trial db’s support page
+   - ex: customer-dev-testing.odoo.com/_odoo/support
+      - This will land on the support page for the Duplicate
+   - Extend expiration beyond 4 hours
+      - Usually 2 months in the future is good estimate
+         - In case the customer needs more time, this can be extended further for UAT
+4. Write/Run Code for Script Locally
+5. Run Script in Duplicate(Trial) database
+6. Do a quick functional check to see script ran successfully
+7. Send Duplicate(Trial) URL for UAT
+
+### SH Script Development Process
+1. Access Customers database through support page
+   - add “/_odoo/support”
+      - ex: customer-database.odoo.com/_odoo/support
+2. Access customer’s Project by Impersonating an admin
+   - Admin is a user with a ⭐ next to their name
+3. Give yourself SH project access as an admin
+   - Settings > Collaborators 
+      - Enter your github username
+      - Change access from User to Admin
+   - Now you should have project SH access on your own odoo.sh account
+4. Write/Run Code for Script Locally
+5. Check which staging branch customer wants to use with their Consultant
+   - Usually it is “dev-staging” if we created the project
+   - If there is only one branch double check with consultant still
+6. Run Script in Staging Branch
+7. Do a quick functional check to see script ran successfully
+8. Send Staging Branch URL for UAT
+
+### On Premise Script Development Process
+1. Write/Run Code for Script Locally
+2. Give Partner the Script file
+
+## Development Process Tips
+### Support Page Differences SaaS Vs SH
+1. SaaS Support Page
+   - Saas support page has No mention of Saas or SH
+2. SH Support Page
+   - Has a message that says this is an Odoo.sh database
+### How to impersonate the Database Admin User on the Support Page
+1. SaaS Support Page
+   - Select login user and click Impersonate
+   - Or input the username of the person to impersonate and click Impersonate
+2. SH Support Page  
+   - Click the “Connect as admin” button to auto impersonate as the admin user
+   - Or input a specific login username and click connect arrow
+
+### SaaS Development Tips
+1. No Python files allowed
+   - Except __manifest__.py and __init__.py within the module directory
+
+#### How to create a field with an XML file
+1. Create data.xml file in data directory in the Module
+2. Use <record> tags
+3. Fill out necessary Field fields
+   - ex: name, ttype, model_id, etc. 
+4. Note: name and external id of the field defined in xml must start with “x_”
+   - ex: “x_new_field” or “x_customer_note”
+
+Example Record:
+        <record id="x_project_number" model="ir.model.fields">
+            <field name="name">x_project_number</field>
+            <field name="field_description">Project Number</field>
+            <field name="model_id" ref="sale.model_sale_order"/>
+            <field name="ttype">char</field>
+        </record>
+
+
 
 
 
