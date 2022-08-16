@@ -62,6 +62,46 @@ There are multiple ways to check
    - Password > Tri/Quadram 
       - Same as logging into our production, odoo.com
 
+# Regular Development Process
+
+## Saas Development Process
+
+1. Access Customers database through support page
+  - add “/_odoo/support”
+    - ex: customer-database.odoo.com/_odoo/support
+  - TODO: add screenshot
+2. Create a duplicate(trial) database
+   - (Optional) Name it with “customer-dev-testing” or something similar
+3. Log into the new trial db’s support page
+   - ex: customer-dev-testing.odoo.com/_odoo/support
+      - This will land on the support page for the Duplicate
+   - Extend expiration beyond 4 hours
+      - Usually 2 months in the future is good estimate
+         - In case the customer needs more time, this can be extended further for UAT
+4. Find Existing Custom Modules for customer in:
+   - [psus-custom repo](https://github.com/odoo-ps/psus-custom)
+   - or [ps-custom](https://github.com/odoo/ps-custom) 
+   - Search for customer name in branches
+5. Create a Development branch in [psus-custom](https://github.com/odoo-ps/psus-custom) to store the SaaS development code
+   - Naming convention: 
+      - version-general_module_name-task_id-tri/quadgram
+      - ex: “13.0-sale-2319423-cic” or “14.0-pos-2345338-kga” 
+6. Develop code for Development Request Locally
+7. NOTE: For New developers, request a code request from a Senior team member before zipping/installing for customer UAT
+8. Zip module directory
+   - Terminal: 
+      - sudo apt-get install zip
+      - zip -r my_module.zip my_module
+   - UI:
+      - right click on module > compress
+      - save as a zip
+9. Check if the Import Module is installed
+10. Import the Module zip
+    - Module should auto install
+11. Do a quick functional check to see module is installed correctly
+12. Send Duplicate(Trial) URL for UAT
+
+
 
 
 
