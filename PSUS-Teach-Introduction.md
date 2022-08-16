@@ -12,7 +12,7 @@ We do a lot of different things: we estimate developments, provide tech support,
 
 Imagine you are a customer, you use Odoo for your company but you have specific needs that the product as it is doesn’t cover. This is where we come in. We will analyze your needs, estimate how much time it will take us, and do it. Now your workflow with Odoo is nice and smooth. 
 
-#### Different Teams inside the team 
+### Different Teams inside the team 
 
 Since we do so many things, we organize our tasks by projects, each project has a Project Leader.
 
