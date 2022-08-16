@@ -135,18 +135,18 @@ There are multiple ways to check
 12. Merge code to staging branch from development branch
     - Example through Terminal:
       - git checkout staging-branch
-git merge 13.0-sale-2319423-cic
-git push
-Install the module in Staging branch
-Check module shows up in Apps
-If not there, click “Update Apps List” > “Update”
-Do a quick functional check to see module is installed correctly
-Send Duplicate(Trial) URL for UAT
-Repeat from Step 8 until Customer approves Development
-Check there are no left over Print statements, unnecessary comments, TODO comments
-Remove all of these and push to development branch
-Create a Github Pull Request from Development branch to Production
-Merge this PR(Pull Request)
+      - git merge 13.0-sale-2319423-cic
+      - git push
+13. Install the module in Staging branch
+    - Check module shows up in Apps
+       - If not there, click “Update Apps List” > “Update”
+14. Do a quick functional check to see module is installed correctly
+15. Send Duplicate(Trial) URL for UAT
+16. Repeat from Step 8 until Customer approves Development
+17. Check there are no left over Print statements, unnecessary comments, TODO comments
+    - Remove all of these and push to development branch
+18. Create a Github Pull Request from Development branch to Production
+19. Merge this PR(Pull Request)
 
 
 
