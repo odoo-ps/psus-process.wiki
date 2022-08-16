@@ -19,21 +19,21 @@ Including any customers with Subscriptions before May 1st, 2021.
    - The following connectors:
       1. Shopify/Woocommerce/Magento connectors
       2. For these ecommerce connectors, the customer must install(Click Install button in Apps app) and manage these themselves, PSUS Technical Team will not help with these
-The customer must pay Line of Code(LOC) Maintenance per each 100 Lines
-Final LOC is rounded to the nearest 100 ceiling
-Example: 1240 LOC > Rounded up to 1300 LOC 
+7. The customer must pay Line of Code(LOC) Maintenance per each 100 Lines
+   - Final LOC is rounded to the nearest 100 ceiling
+      1. Example: 1240 LOC > Rounded up to 1300 LOC 
 
-Exceptions:
-This Policy does not affect old customers who have developments done with Old Pricing
-Old Pricing is Maintenance for Per Hour Pricing
-However, PSUS Technical Team encourages these customers to switch to new pricing when/if requesting additional developments and new pricing is policy is more cost effective and clear. It also keeps R&D Cost of feature and Maintenance separate.
-Customers who have taken the official Technical Training and finished the Course
-Will be allowed to create their own customer developments
-Will be allowed to manage their own SH project and Github Repository
-Partner Development Requests
-Partner will receive the development but they must test and install the Development themselves
-They will not pay Maintenance
-This means they will not receive Bug Fixes or Code Upgrade
+#### Exceptions:
+1. This Policy does not affect old customers who have developments done with Old Pricing
+   1. Old Pricing is Maintenance for Per Hour Pricing
+   2. However, PSUS Technical Team encourages these customers to switch to new pricing when/if requesting additional developments and new pricing is policy is more cost effective and clear. It also keeps R&D Cost of feature and Maintenance separate.
+2. Customers who have taken the official Technical Training and finished the Course
+   1. Will be allowed to create their own customer developments
+   2. Will be allowed to manage their own SH project and Github Repository
+3. Partner Development Requests
+   1. Partner will receive the development but they must test and install the Development themselves
+   2. They will not pay Maintenance
+      1. This means they will not receive Bug Fixes or Code Upgrade
 
 All development requests require customers to have enough remaining success pack hours to begin the development(the balance should be at the least the given estimated hours + 30% of the estimate). If customers do not have hours after an estimate is given then the request will stay on hold until they buy enough hours and they will be pushed back in the queue.
  
