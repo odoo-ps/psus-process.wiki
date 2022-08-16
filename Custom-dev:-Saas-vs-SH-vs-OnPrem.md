@@ -101,6 +101,54 @@ There are multiple ways to check
 11. Do a quick functional check to see module is installed correctly
 12. Send Duplicate(Trial) URL for UAT
 
+## SH Development Process
+1. Access Customers database through support page
+2. Click on “Project” button on support page and access Customer’s Project by Impersonating an admin
+   - Admin is a user with a ⭐ next to their name
+3. Give yourself SH project access as an admin
+   - Settings > Collaborators 
+      - Enter your github username
+   - Change access from User to Admin
+      - Now you should have project SH access on your own odoo.sh account
+4. Check if PSUS owns the customers repository
+   - Easiest way to check is try making the Development branch and forking from Production branch
+      - If access is denied then you do not have Github Collaborator Access
+   - Another way to tell we own the repository is the name should follow “psus-companyname” if it is created by us
+      - Note there are some cases where this is not correct
+         - ex: we transferred the repository to them, legacy repositories, etc.
+5. Request Github Collaborator Access if needed (repository not owned by us)
+   - Ask consultant to request access from the customer
+   - [Doc](https://docs.github.com/en/github/setting-up-and-managing-your-github-user-account/managing-access-to-your-personal-repositories/inviting-collaborators-to-a-personal-repository) if customer hasn't done it before
+6. Once you have access, create a Development branch that forks from production
+   - Naming convention: 
+      - version-general_module_name-task_id-tri/quadgram
+      - ex: “13.0-sale-2319423-cic” or “14.0-pos-2345338-kga”
+7. Clone the Repository locally
+   - Checkout the Development branch that was created
+8. Develop code for Development Request Locally
+9. Push code to branch
+   - This code will show up now on SH
+10. NOTE: For new developers, request a code request from a Senior team member before pushing to staging for customer UAT
+11. Check which staging branch customer wants to use with their Consultant
+    - Usually it is “dev-staging” if we created the project
+    - If there is only one branch double check with consultant still
+12. Merge code to staging branch from development branch
+    - Example through Terminal:
+      - git checkout staging-branch
+git merge 13.0-sale-2319423-cic
+git push
+Install the module in Staging branch
+Check module shows up in Apps
+If not there, click “Update Apps List” > “Update”
+Do a quick functional check to see module is installed correctly
+Send Duplicate(Trial) URL for UAT
+Repeat from Step 8 until Customer approves Development
+Check there are no left over Print statements, unnecessary comments, TODO comments
+Remove all of these and push to development branch
+Create a Github Pull Request from Development branch to Production
+Merge this PR(Pull Request)
+
+
 
 
 
