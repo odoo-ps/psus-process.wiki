@@ -12,15 +12,15 @@ Including any customers with Subscriptions before May 1st, 2021.
 2. Any technical specification or design Idea written in the task description is treated as a suggestion. The feature development design is done independent of any suggestion based on developers own Ideas and thought process with the Odoo framework in mind. This allows developers to make simple and the most efficient solutions to solve given requests. 
 3. PSUS Technical Team must own the SH Project and Github Repository
 4. Customer will not have access to the SH Project and Github Repository(with exceptions mentioned below)
-   - Their Business Analyst can have access to the SH Project
-   - Their Account Manager can have access after Success Pack is finished and Project Implementation is over
+   1. Their Business Analyst can have access to the SH Project
+   2. Their Account Manager can have access after Success Pack is finished and Project Implementation is over
 5. No customer created developments are allowed in the SH Project
 6. No Third-Party Apps are allowed in the SH Project except
-   - The following connectors:
+   1. The following connectors:
       1. Shopify/Woocommerce/Magento connectors
       2. For these ecommerce connectors, the customer must install(Click Install button in Apps app) and manage these themselves, PSUS Technical Team will not help with these
 7. The customer must pay Line of Code(LOC) Maintenance per each 100 Lines
-   - Final LOC is rounded to the nearest 100 ceiling
+   1. Final LOC is rounded to the nearest 100 ceiling
       1. Example: 1240 LOC > Rounded up to 1300 LOC 
 
 #### Exceptions:
@@ -41,13 +41,13 @@ All developments are served on a First Come First Serve (FCFS) basis. After the 
 
 Please set these expectations if a customer is requesting developments done by the PSUS Technical Team. Any further questions or concerns can be directed to PSUS - Saas Customization Project Leader, Cindey(CIC). 
 
-General Info & FAQ
+## General Info & FAQ
 Project Leader: Cindey Caine(CIC)
 
 Project Link: [Ps - US SaaS Customization](https://www.odoo.com/web#action=333&active_id=360&model=project.task&view_type=kanban&cids=3&menu_id=4720)
 
-Task Template(Make a Copy): https://www.odoo.com/web#id=2684795&cids=3&menu_id=4720&action=333&active_id=360&model=project.task&view_type=form
-What types of Developments are NOT allowed? 
+Task Template(Make a Copy): [Template](https://www.odoo.com/web#id=2684795&cids=3&menu_id=4720&action=333&active_id=360&model=project.task&view_type=form)
+#### What types of Developments are NOT allowed? 
 Odoo Debranding
 Exception: “Powered by Odoo” on email templates/website
 Whole Website Themes
