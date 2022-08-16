@@ -88,13 +88,14 @@ https://docs.google.com/document/d/1DwWyriV_Kj53EqmDostZoY8FXZ0whAVdU-zNHIv9T1w
 #### Can Developments be done for Partners?
 Yes, the Partner must have a partner pack/partnership. 
 Some Rules:
-The Partner will not be charged a Maintenance fee
-The Partner will be responsible for Testing and installation into their or their customer’s database
-We will give the customer a zip file of the module to test and deploy into Production
-If there are any errors or changes, the Partner will need to use pack hours to resolve these
-What if the Customer no longer wants the Development?
+1. The Partner will not be charged a Maintenance fee
+2. The Partner will be responsible for Testing and installation into their or their customer’s database
+   - We will give the customer a zip file of the module to test and deploy into Production
+3. If there are any errors or changes, the Partner will need to use pack hours to resolve these
+
+#### What if the Customer no longer wants the Development?
 If the Development is still in progress, we cancel the development. The pack hours that the Developer took to do everything so far will stay on the ticket. The customer will not get charged any Maintenance fee if they want to cancel the development. 
-    If the Development is in Production and they are currently paying Maintenance fees, we can remove(uninstall) the development and remove the code from their database. The Account Manager will be responsible for removing the Maintenance fee from their subscription. Create a ticket in PSUS - Technical Support to have this done. 
+If the Development is in Production and they are currently paying Maintenance fees, we can remove(uninstall) the development and remove the code from their database. The Account Manager will be responsible for removing the Maintenance fee from their subscription. Create a ticket in PSUS - Technical Support to have this done. 
 
 What if the Customer doesn’t want to pay the Maintenance Fee anymore(ex: goes to a Partner) or if the Customer wants ownership of the Github/SH Project?
     We will transfer the SH Project and Github Repository to the Partner or Customer. Talk to Cindey(CIC) to initiate this. The Account Manager will be responsible for removing the Maintenance fee from their subscription. 
