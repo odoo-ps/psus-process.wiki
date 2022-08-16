@@ -230,6 +230,7 @@ There are multiple ways to check
    - ex: “x_new_field” or “x_customer_note”
 
 Example Record:
+```xml
         <record id="x_project_number" model="ir.model.fields">
             <field name="name">x_project_number</field>
             <field name="field_description">Project Number</field>
