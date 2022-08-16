@@ -48,41 +48,44 @@ Project Link: [Ps - US SaaS Customization](https://www.odoo.com/web#action=333&a
 
 Task Template(Make a Copy): [Template](https://www.odoo.com/web#id=2684795&cids=3&menu_id=4720&action=333&active_id=360&model=project.task&view_type=form)
 #### What types of Developments are NOT allowed? 
-Odoo Debranding
-Exception: “Powered by Odoo” on email templates/website
-Whole Website Themes
-e-Commerce integrations (we already have solutions)
-Connectors to self-hosted systems or home grown/developed systems
-Any automation that does not save time or does not help improve process when implementing Odoo
-API Integration for any feature that is available in Odoo
-Anything that looks like their existing system
-What Developments are allowed on the Saas Platform (Odoo SH not required)? 
-QWeb Only Developments
-PDF Reports
-Website Templates
-Mexico Localization Addendas 
-https://www.odoo.com/documentation/15.0/applications/finance/accounting/fiscal_localizations/localizations/mexico.html
-What API Connector Developments are allowed? 
+1. Odoo Debranding
+   1. Exception: “Powered by Odoo” on email templates/website
+2. Whole Website Themes
+3. e-Commerce integrations (we already have solutions)
+4. Connectors to self-hosted systems or home grown/developed systems
+5. Any automation that does not save time or does not help improve process when implementing Odoo
+6. API Integration for any feature that is available in Odoo
+7. Anything that looks like their existing system
+
+#### What Developments are allowed on the Saas Platform (Odoo SH not required)? 
+1. QWeb Only Developments
+2. PDF Reports
+3. Website Templates
+4. Mexico Localization Addendas ([doc](https://www.odoo.com/documentation/15.0/applications/finance/accounting/fiscal_localizations/localizations/mexico.html))
+
+#### What API Connector Developments are allowed? 
 For the PSUS team to consider an API Connector we need several things:
-Clear Documentation from the API
-Example: Link to API, PDF of Documentation, etc. 
-Access to an API Testing environment
-Example: API Sandbox Account, Testing Account, etc. 
-Flowchart or Flow of the actions that will happen between Odoo and the API software
-Exact Requirements of the Connector and what information will be transferred
-Field mapping in the API and Odoo(if required)
+1. Clear Documentation from the API
+   1. Example: Link to API, PDF of Documentation, etc. 
+2. Access to an API Testing environment
+   1. Example: API Sandbox Account, Testing Account, etc. 
+3. Flowchart or Flow of the actions that will happen between Odoo and the API software
+4. Exact Requirements of the Connector and what information will be transferred
+5. Field mapping in the API and Odoo(if required)
 
 If these requirements are not met, we may request additional information from the API Software or we may decline to proceed with the Estimate/Development. 
-Can IoT Box Drivers be developed? 
-No, the PSUS Technical Team does not do IoT Box Driver development. The customer should contact a Partner or use the Odoo Developer on Demand service for these requests. 
-https://www.odoo.com/page/developers-on-demand
-SPS Commerce EDI Developments
-EDI Experts(who to contact with questions):
-Ben(BMU) (SF office)
-John(JOT) (BF office)
-SPS Commerce Integration Options
+
+#### Can IoT Box Drivers be developed? 
+No, the PSUS Technical Team does not do IoT Box Driver development. The customer should contact a Partner or use the Odoo Developer on Demand service for these requests. ([Info](https://www.odoo.com/page/developers-on-demand))
+
+#### SPS Commerce EDI Developments
+1. EDI Experts(who to contact with questions):
+   - Ben(BMU) (SF office)
+   - John(JOT) (BF office)
+2. SPS Commerce Integration Options
 https://docs.google.com/document/d/1DwWyriV_Kj53EqmDostZoY8FXZ0whAVdU-zNHIv9T1w
-Can Developments be done for Partners?
+
+#### Can Developments be done for Partners?
 Yes, the Partner must have a partner pack/partnership. 
 Some Rules:
 The Partner will not be charged a Maintenance fee
