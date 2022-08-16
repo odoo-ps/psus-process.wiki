@@ -148,6 +148,20 @@ There are multiple ways to check
 18. Create a Github Pull Request from Development branch to Production
 19. Merge this PR(Pull Request)
 
+## On Premise Development Process
+1. Develop code for Development Request Locally
+2. NOTE: For New developers, request a code request from a Senior team member before zipping/sending to partner for UAT
+3. Zip module directory
+   - Terminal: 
+      - sudo apt-get install zip
+      - zip -r my_module.zip my_module
+   - UI:
+      - right click on module > compress
+      - save as a zip
+4. Give the Zip to the Partner to test
+5. Repeat from 1 until Customer approves Development
+
+
 
 
 
