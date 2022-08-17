@@ -266,20 +266,21 @@ Here are some topics that may suit one format over the other. (Remember either f
 2. Ask the Consultant what is the best email to reach the Customer. 
    - Add this email as a follower to the task. 
 3. Write the sample code
-See the Sample Code section for more details
-During Email
-Write out an email that directly answers the customer’s questions
-Use examples
-Link to specific documentation
-Ex: https://www.odoo.com/documentation/13.0/howtos/backend.html#inheritance
-Link to specific snippets of odoo source code in GitHub
-Ex: https://github.com/odoo/odoo/blob/13.0/addons/sale/models/sale.py#L774
-This is highly effective to give the customer a concrete example
-Also lets them explore around that code snippet in source code
-Will encourage the customer to do code reading/research
-The “Why” they should do something is just as important as the “How”
-Explain any Sample code that was written
-Send the Email through the “Send Message” button on the Task Chatter. 
+   - See the Sample Code section for more details
+
+### During Email
+1. Write out an email that directly answers the customer’s questions
+2. Use examples
+3. Link to specific documentation
+   - Ex: https://www.odoo.com/documentation/13.0/howtos/backend.html#inheritance
+4. Link to specific snippets of odoo source code in GitHub
+   - Ex: https://github.com/odoo/odoo/blob/13.0/addons/sale/models/sale.py#L774
+   - This is highly effective to give the customer a concrete example
+   - Also lets them explore around that code snippet in source code
+   - Will encourage the customer to do code reading/research
+5. The “Why” they should do something is just as important as the “How”
+6. Explain any Sample code that was written
+7. Send the Email through the “Send Message” button on the Task Chatter. 
 Please do not send it through your odoo Gmail account directly.  
 We want to avoid the Customer having direct contact with you. 
 Always direct them back to the Consultant if they email you directly. 
