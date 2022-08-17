@@ -228,14 +228,14 @@ Here are some topics that may suit one format over the other. (Remember either f
 1. Join the Hangout link a little before the time. (ex: Join five min or so before the scheduled time)
 2. Check with the Customer to make sure everyone on their side is present before starting.
 3. Introduce yourself and the team
-Ex: “Hello, my name is ____ and I’m on the technical team at Odoo SF.”
-See what the customer wants to talk about first. Let them explain their company/situation.
-You don’t need to be nervous. Having more experience will give you more confidence. 
-It's okay to not know the answer to something. Note down the question and mention you will follow up either by an email or another call if there is enough to warrant a call. 
-Calls typically last an hour. 
-They may be shorter. 
-If they need to go longer and your schedule allows for it, you may continue the call. 
-However, you can stop the call at an hour since that is the given time allocated. 
+   - Ex: “Hello, my name is ____ and I’m on the technical team at Odoo SF.”
+4. See what the customer wants to talk about first. Let them explain their company/situation.
+5. You don’t need to be nervous. Having more experience will give you more confidence. 
+6. It's okay to not know the answer to something. Note down the question and mention you will follow up either by an email or another call if there is enough to warrant a call. 
+7. Calls typically last an hour. 
+   - They may be shorter. 
+   - If they need to go longer and your schedule allows for it, you may continue the call. 
+   - However, you can stop the call at an hour since that is the given time allocated. 
 
 What if the Customer does not show up?
 Wait 15 minutes to see if the Customer shows up or not
