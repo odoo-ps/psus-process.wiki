@@ -237,33 +237,35 @@ Here are some topics that may suit one format over the other. (Remember either f
    - If they need to go longer and your schedule allows for it, you may continue the call. 
    - However, you can stop the call at an hour since that is the given time allocated. 
 
-What if the Customer does not show up?
-Wait 15 minutes to see if the Customer shows up or not
-Contact the Consultant either on the task via ping or through chat to see if they know where the customer is. 
-If the customer does not show up after 15 min.
-Let the Consultant know the situation and how long you waited. 
-Ask if the Customer wants to reschedule the call. 
-Log the time you waited for the customer to show up. 
-After Call
-Write a brief summary and send a follow-up email.
-Check with the consultant the best email to follow up with the customer is. 
-Add them as a follower(more on this in the Technical Email section below).
-If there were additional questions asked that need more research, plan when you will do the research and get back to the customer. 
-This may be in a second call if the topic is large.
-Or a simple email if the topic is small.
-Let the consultant know how the call went if there was anything they need to do on their end.
-Set Activity to follow up on the ticket
-Usually, a week is a good gap
-If there is no response from the Customer or the Consultant, the ticket can be moved to the Done stage
-Log a note there was no follow-up response
-Do timesheet for the call
-Technical Emails
-Before Email
-Take your time to do research/code reading to understand the problem and answer the question thoroughly. 
-Ask the Consultant what is the best email to reach the Customer. 
-Add this email as a follower to the task. 
+8. What if the Customer does not show up?
+   - Wait 15 minutes to see if the Customer shows up or not
+   - Contact the Consultant either on the task via ping or through chat to see if they know where the customer is. 
+   - If the customer does not show up after 15 min.
+     - Let the Consultant know the situation and how long you waited. 
+     - Ask if the Customer wants to reschedule the call. 
+   - Log the time you waited for the customer to show up. 
 
-Write the sample code
+### After Call
+1. Write a brief summary and send a follow-up email.
+   - Check with the consultant the best email to follow up with the customer is. 
+   - Add them as a follower(more on this in the Technical Email section below).
+2. If there were additional questions asked that need more research, plan when you will do the research and get back to the customer. 
+   - This may be in a second call if the topic is large.
+   - Or a simple email if the topic is small.
+3. Let the consultant know how the call went if there was anything they need to do on their end.
+4. Set Activity to follow up on the ticket
+   - Usually, a week is a good gap
+5. If there is no response from the Customer or the Consultant, the ticket can be moved to the Done stage
+   - Log a note there was no follow-up response
+6. Do timesheet for the call
+
+## Technical Emails
+
+### Before Email
+1. Take your time to do research/code reading to understand the problem and answer the question thoroughly. 
+2. Ask the Consultant what is the best email to reach the Customer. 
+   - Add this email as a follower to the task. 
+3. Write the sample code
 See the Sample Code section for more details
 During Email
 Write out an email that directly answers the customer’s questions
