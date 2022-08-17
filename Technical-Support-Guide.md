@@ -150,22 +150,27 @@ This can mean:
 1. Greeting the customer via their Company or Name
 2. Using professional business language
 3. Knowing whom to direct the customer to if their question does not relate to your technical expertise
-Adding pleasantries such as, “Have a nice day” or “Thank you for your patience”
-Make Meaningful Small Talk, that helps in starting the conversion in a nice way.
-Etc.
+4. Adding pleasantries such as, “Have a nice day” or “Thank you for your patience”
+5. Make Meaningful Small Talk, that helps in starting the conversion in a nice way.
+6. Etc.
 Friendly talk is perfectly fine to engage in. Just be mindful of your topics and conversations. 
-Dealing with Difficult Customers
+
+#### Dealing with Difficult Customers
 It is NOT acceptable if the customer is being unprofessional on their end. 
+
 This may include:
-Talking down to you
-Yelling
-Inappropriate behaviors
-Anything unacceptable in an office environment
-Etc. 
+1. Talking down to you
+2. Yelling
+3. Inappropriate behaviors
+4. Anything unacceptable in an office environment
+5. Etc.
+ 
 Please notify the Process Leader, Jigar(jam), or their Consultant as soon as you notice any negative behaviors. If there are also any disagreements please let us know. Even if it is a small issue, we want to make sure you are being treated with respect. 
 We will raise the issue with the Account Manager/Sales Person to correctly set expectations with the customer. 
-Call vs Email Format
+
+#### Call vs Email Format
 If it’s not specified when should we do a Call vs Email?
+
 Generally, an Email is good enough most of the time. 
 
 Note that any topic usually can be either a Call or an Email. Sometimes it makes more sense to choose one over the other, but if the customer requests a specific format we try to accommodate that. 
@@ -174,51 +179,55 @@ However, if they are insisting on one format but you believe the other is better
 
 Here are some topics that may suit one format over the other. (Remember either format is perfectly fine for any topic).
 
-Example Topics for Emails:
-Documentation or reading heavy topics
-Ex: Navigating Odoo source code
-Sample code/scripts
-Very specific question
-Ex: “I’m looking for more information on how this MRP process works in relation to ______ in the source code.”
-Error/Debugging help
-Ex: “My code does not work here and gives this error, how do I fix this or how should I go about fixing this?”
-Example Topics for Calls:
-Setting up SH, how to do development in SH
-General advice for server setup
-Note: we do not help the customer set up their server live, but we will give advice and information on best practices. 
-Best practice on doing Odoo Development
-Best practice on doing Odoo code migration
-How to use Odoo’s External API
-Technical Calls
-Before Call
-The consultant will have already added questions or information to be discussed during the call. 
-Please ask the consultant for more information if the question is unclear.
-It is Okay to have a call to gather information and follow up with either email or another call to answer the question(s).
-Prepare general answers/documentation for the call. 
-It might be helpful to create a google doc with questions/answers. 
-Example: 
-Question: Where do I find source code on SH?
-Answer: 
-https://www.odoo.com/documentation/user/13.0/odoo_sh/getting_started/online-editor.html#edit-the-source-code
-Explain directory structure
-Home > odoo > src > odoo
-Home > odoo > src > enterprise
-Research anything you are unsure of before the call
-Ask the team/Jigar(jam) if there is anything you are not 100% sure on
-It’s better to be over-prepared than under-prepared
-A teammate may already have knowledge on that specific subject and can give other resources
-Reference the Experts List for teammates knowledgeable on specific topics
-https://docs.google.com/document/d/1PC2rheRFdAxVJ2PGq3uae7zBdjkqaM46wyePuR8SOIQ/edit#heading=h.nntllakza0uj
-Schedule the call through the Consultant by either giving:
-Certain day/time slots (ex: Wed or Thursday Next week at 11 am PDT)
-Link to your Google calendar
-Have the consultant send the google invite which will have the Google Hangout link to use
-Do not book more than one call per Day
-Give ample time to do research/prepare beforehand when scheduling the call
-During Call
-Join the Hangout link a little before the time. (ex: Join five min or so before the scheduled time)
-Check with the Customer to make sure everyone on their side is present before starting.
-Introduce yourself and the team
+##### Example Topics for Emails:
+1. Documentation or reading heavy topics
+   - Ex: Navigating Odoo source code
+2. Sample code/scripts
+3. Very specific question
+   - Ex: “I’m looking for more information on how this MRP process works in relation to ______ in the source code.”
+4. Error/Debugging help
+   - Ex: “My code does not work here and gives this error, how do I fix this or how should I go about fixing this?”
+
+##### Example Topics for Calls:
+1. Setting up SH, how to do development in SH
+2. General advice for server setup
+   - Note: we do not help the customer set up their server live, but we will give advice and information on best practices. 
+3. Best practice on doing Odoo Development
+4. Best practice on doing Odoo code migration
+5. How to use Odoo’s External API
+
+
+## Technical Calls
+
+### Before Call
+1. The consultant will have already added questions or information to be discussed during the call. 
+2. Please ask the consultant for more information if the question is unclear.
+3. It is Okay to have a call to gather information and follow up with either email or another call to answer the question(s).
+4. Prepare general answers/documentation for the call. 
+   - It might be helpful to create a google doc with questions/answers. 
+   - Example: 
+     - Question: Where do I find source code on SH?
+     - Answer: 
+     - https://www.odoo.com/documentation/user/13.0/odoo_sh/getting_started/online-editor.html#edit-the-source-code
+     - Explain directory structure
+     - Home > odoo > src > odoo
+     - Home > odoo > src > enterprise
+5. Research anything you are unsure of before the call
+6. Ask the team/Jigar(jam) if there is anything you are not 100% sure on
+   - It’s better to be over-prepared than under-prepared
+   - A teammate may already have knowledge on that specific subject and can give other resources
+   - Reference the Experts [list](https://docs.google.com/document/d/1PC2rheRFdAxVJ2PGq3uae7zBdjkqaM46wyePuR8SOIQ/edit#heading=h.nntllakza0uj) for teammates knowledgeable on specific topics
+7. Schedule the call through the Consultant by either giving:
+   - Certain day/time slots (ex: Wed or Thursday Next week at 11 am PDT)
+   - Link to your Google calendar
+8. Have the consultant send the google invite which will have the Google Hangout link to use
+9. Do not book more than one call per Day
+10. Give ample time to do research/prepare beforehand when scheduling the call
+
+### During Call
+1. Join the Hangout link a little before the time. (ex: Join five min or so before the scheduled time)
+2. Check with the Customer to make sure everyone on their side is present before starting.
+3. Introduce yourself and the team
 Ex: “Hello, my name is ____ and I’m on the technical team at Odoo SF.”
 See what the customer wants to talk about first. Let them explain their company/situation.
 You don’t need to be nervous. Having more experience will give you more confidence. 
