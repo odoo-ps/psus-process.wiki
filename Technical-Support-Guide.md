@@ -131,23 +131,25 @@ Feel free to add any other tags or remove them if they do not apply to the ticke
    - “What do you mean by _____?” 
    - “Can you explain what _____ means in relation to _____?
    - “Why do you want to do things in a specific way only”
-5. Give a clear explanation of why they should do something
-Example: 
-Okay: Using External API is better than direct SQL and bypassing the ORM layer.
-Better: Using External API is better than direct SQL because ORM handles most of the logic, can prevent errors and guarantee persistent data.  
-Most of the time it's better to assume the customer does not know anything about the topic and treat them as the first-grader
-It's better to start off generally then focus down once the customer expresses interest in something. 
-Example: 
-Customer: “I want help with SH?”
-Tech: “How are you planning to use SH? What specifically about SH? Have you seen the documentation on SH?”
-Customer: “Yes, I’ve read some documentation. I want to know how to push code to SH”
-Tech: “Okay, first ………..”
-Professionalism
+6. Give a clear explanation of why they should do something
+   - Example: 
+     - Okay: Using External API is better than direct SQL and bypassing the ORM layer.
+     - Better: Using External API is better than direct SQL because ORM handles most of the logic, can prevent errors and guarantee persistent data.  
+7. Most of the time it's better to assume the customer does not know anything about the topic and treat them as the first-grader
+   - It's better to start off generally then focus down once the customer expresses interest in something. 
+   - Example: 
+     - Customer: “I want help with SH?”
+     - Tech: “How are you planning to use SH? What specifically about SH? Have you seen the documentation on SH?”
+     - Customer: “Yes, I’ve read some documentation. I want to know how to push code to SH”
+     - Tech: “Okay, first ………..”
+
+#### Professionalism
 As part of the Professional Services Team, often you will be dealing with customers directly either through email or a call. We want to maintain a professional appearance to the customer. 
+
 This can mean:
-Greeting the customer via their Company or Name
-Using professional business language
-Knowing whom to direct the customer to if their question does not relate to your technical expertise
+1. Greeting the customer via their Company or Name
+2. Using professional business language
+3. Knowing whom to direct the customer to if their question does not relate to your technical expertise
 Adding pleasantries such as, “Have a nice day” or “Thank you for your patience”
 Make Meaningful Small Talk, that helps in starting the conversion in a nice way.
 Etc.
