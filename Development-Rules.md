@@ -98,9 +98,9 @@ If the Development is still in progress, we cancel the development. The pack hou
 If the Development is in Production and they are currently paying Maintenance fees, we can remove(uninstall) the development and remove the code from their database. The Account Manager will be responsible for removing the Maintenance fee from their subscription. Create a ticket in PSUS - Technical Support to have this done. 
 
 #### What if the Customer doesn’t want to pay the Maintenance Fee anymore(ex: goes to a Partner) or if the Customer wants ownership of the Github/SH Project?
-    We will transfer the SH Project and Github Repository to the Partner or Customer. Talk to Cindey(CIC) to initiate this. The Account Manager will be responsible for removing the Maintenance fee from their subscription. <br />
-    Any issues with the original Development will not be covered anymore once they stop paying for Maintenance. If the Customer wants the PSUS Team to fix any issues/bugs, they will need to have Success Pack Hours and we will use those to resolve any issues. <br />
-    The PSUS team will only upgrade the code in the future if the customer agrees to pay 12 months of backpay LOC maintenance and agrees to pay maintenance going forwards for all their custom modules. If the customer has added other 3PA or custom modules developed by a partner, they will be subject to a code review. The PSUS team can refuse to maintain the code if it is not up to our coding standards or has excess code that is not viable. The customer must also agree to transfer their Odoo.sh project to the PSUS team. 
+We will transfer the SH Project and Github Repository to the Partner or Customer. Talk to Cindey(CIC) to initiate this. The Account Manager will be responsible for removing the Maintenance fee from their subscription.<br />
+Any issues with the original Development will not be covered anymore once they stop paying for Maintenance. If the Customer wants the PSUS Team to fix any issues/bugs, they will need to have Success Pack Hours and we will use those to resolve any issues. <br />
+The PSUS team will only upgrade the code in the future if the customer agrees to pay 12 months of backpay LOC maintenance and agrees to pay maintenance going forwards for all their custom modules. If the customer has added other 3PA or custom modules developed by a partner, they will be subject to a code review. The PSUS team can refuse to maintain the code if it is not up to our coding standards or has excess code that is not viable. The customer must also agree to transfer their Odoo.sh project to the PSUS team. 
 
 ## Odoo Studio: Not Allowed in Developments 
 #### Why are Studio fields/models/etc. not allowed in Developments?
@@ -118,9 +118,9 @@ Other reasons that using Studio in developments can pose several issues:
       - We want to separate studio from development to prevent these issues
 
 #### How to keep the data in Old Studio fields in new Development fields?
-We request the BSA to export the data from the old field(s) and import them into the new field(s). This can be done with a UI import and export with a CSV or XLS file. < /br>
-Example: < /br>
-Old Studio Field: x_studio_project_manager < /br>
-New Python Field: project_manager < /br>
+We request the BSA to export the data from the old field(s) and import them into the new field(s). This can be done with a UI import and export with a CSV or XLS file. <br />
+Example:<br />
+Old Studio Field: x_studio_project_manager <br />
+New Python Field: project_manager<br />
 
 The Developer will give a list of new fields that are mapped to the old studio fields. If they did not provide the list, please request this from them.
