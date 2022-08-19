@@ -281,57 +281,59 @@ Here are some topics that may suit one format over the other. (Remember either f
 5. The “Why” they should do something is just as important as the “How”
 6. Explain any Sample code that was written
 7. Send the Email through the “Send Message” button on the Task Chatter. 
-Please do not send it through your odoo Gmail account directly.  
-We want to avoid the Customer having direct contact with you. 
-Always direct them back to the Consultant if they email you directly. 
-This is also for tracking purposes 
-If there are any issues, it's good to easily access the email thread. 
-You can also ping the Consultant and have them pass the response to the customer
-This just takes longer as they become a middle man
-Whereas responding directly through Message in the ticket will give the customer a way to communicate directly
-Practice Professional Email writing
-See Section below for more information
-After Email
-Set Activity to follow up on the ticket
-A week is a good gap for Emails as well
-If there is no response from the Customer or the Consultant, the ticket can be moved to the Done stage
-Log a note there was no follow-up response
-Sample Code
-Sample code is a generic code/script that can help give the customer a guide on how to achieve something.
-What is the difference between Sample Code and Development?
-Customer: I want a scheduled action that does X, and Y on the specific Model Z. 
-Development: 
-Coding to the specific requirement
-Giving the customer the exact scheduled action that does X, and Y on the specific Model Z. 
-Sample: 
-Giving a generic sample of how to achieve X and Y, maybe on Model A instead of Model Z.
-Only doing very basic code
-Does not go into very detailed specifics
-If the customer has further questions, we can answer them but will not provide the complete code
-Sample API Script Example:
-Emmie(ehe) created a sample script for the customer. 
-https://www.odoo.com/web#id=2178898&action=333&active_id=1415&model=project.task&view_type=form&cids=&menu_id=4720
-Check her attached python file for an example
-Note: We will not take responsibility for the code the customer writes based on the samples
-If they break something or it doesn’t work, we can try debugging but that will consume more pack hours. 
-Professional Email Writing
-As part of the Professional Services Team, we want to maintain a professional image and etiquette in our emails
-Start with a greeting to the customer
-Ex: “Hello _____,” or “Dear _____,”
-Keep the body of the email neat. 
-Use multiple paragraphs to break up a large block of text
-This is easier to read most of the time
-Use an outline format if there are a lot of links
-Use numerical or dot bullet points to clearly list points or further questions
-Do not use slang, emotes, or abbreviations
-Ex: “lol” or  “:)”
-This is however fine to use in chatter log notes with colleagues
-Add pleasantries
-Ex: “Have a good day” or “Thank you for your time”
-Use a sign off
-Ex: “Sincerely,” or “Regards,”
-Double-check your Signature for your account
-If everything is set up correctly you won’t need to add your name at the end of the email. 
+   - Please do not send it through your odoo Gmail account directly.  
+   - We want to avoid the Customer having direct contact with you. 
+     - Always direct them back to the Consultant if they email you directly. 
+   - This is also for tracking purposes 
+   - If there are any issues, it's good to easily access the email thread. 
+8. You can also ping the Consultant and have them pass the response to the customer
+   - This just takes longer as they become a middle man
+   - Whereas responding directly through Message in the ticket will give the customer a way to communicate directly
+9. Practice Professional Email writing
+   - See Section below for more information
+
+### After Email
+1. Set Activity to follow up on the ticket
+   - A week is a good gap for Emails as well
+2. If there is no response from the Customer or the Consultant, the ticket can be moved to the Done stage
+   - Log a note there was no follow-up response
+
+### Sample Code
+1. Sample code is a generic code/script that can help give the customer a guide on how to achieve something.
+2. What is the difference between Sample Code and Development?
+   - Customer: I want a scheduled action that does X, and Y on the specific Model Z. 
+   - Development: 
+     - Coding to the specific requirement
+     - Giving the customer the exact scheduled action that does X, and Y on the specific Model Z. 
+   - Sample: 
+     - Giving a generic sample of how to achieve X and Y, maybe on Model A instead of Model Z.
+     - Only doing very basic code
+     - Does not go into very detailed specifics
+   - If the customer has further questions, we can answer them but will not provide the complete code
+3. Sample API Script Example:
+   - Emmie(ehe) created a [sample script](https://www.odoo.com/web#id=2178898&action=333&active_id=1415&model=project.task&view_type=form&cids=&menu_id=4720) for the customer. 
+   - Check her attached python file for an example
+4. Note: We will not take responsibility for the code the customer writes based on the samples
+   - If they break something or it doesn’t work, we can try debugging but that will consume more pack hours. 
+
+### Professional Email Writing
+1. As part of the Professional Services Team, we want to maintain a professional image and etiquette in our emails
+2. Start with a greeting to the customer
+   - Ex: “Hello _____,” or “Dear _____,”
+3. Keep the body of the email neat. 
+   - Use multiple paragraphs to break up a large block of text
+   - This is easier to read most of the time
+4. Use an outline format if there are a lot of links
+5. Use numerical or dot bullet points to clearly list points or further questions
+6. Do not use slang, emotes, or abbreviations
+   - Ex: “lol” or  “:)”
+   - This is however fine to use in chatter log notes with colleagues
+8. Add pleasantries
+   - Ex: “Have a good day” or “Thank you for your time”
+9. Use a sign off
+   - Ex: “Sincerely,” or “Regards,”
+10. Double-check your Signature for your account
+    - If everything is set up correctly you won’t need to add your name at the end of the email. 
 
 Timesheet
 What do I timesheet?
