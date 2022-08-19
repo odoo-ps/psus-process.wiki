@@ -335,29 +335,31 @@ Here are some topics that may suit one format over the other. (Remember either f
 10. Double-check your Signature for your account
     - If everything is set up correctly you won’t need to add your name at the end of the email. 
 
-Timesheet
-What do I timesheet?
-Any time spent on the related PSUS Tech ticket should be time sheeted.
-This includes:
-Research before call
-Sample Code writing
-Call with customer
-Email writing
-Long form meeting with Consultant (if ticket needed it)
-Follow up emails/research
-How much do I timesheet?
-There is no exact amount of time you need/should spend on one of the items listed above
-If you are newer to the team, you can log extra hours you spend learning under PSUS - Misc. with the task R&D / Self Learning
-Use your best judgment on what is research vs your own learning.
+## Timesheet
+### What do I timesheet?
+1. Any time spent on the related PSUS Tech ticket should be time sheeted.
+2. This includes:
+   - Research before call
+   - Sample Code writing
+   - Call with customer
+   - Email writing
+   - Long form meeting with Consultant (if ticket needed it)
+   - Follow up emails/research
 
-Research/Change Request/UAT
+### How much do I timesheet?
+1. There is no exact amount of time you need/should spend on one of the items listed above
+2. If you are newer to the team, you can log extra hours you spend learning under PSUS - Misc. with the task R&D / Self Learning
+3. Use your best judgment on what is research vs your own learning.
+
+## Research/Change Request/UAT
 ***Note: This does not apply for research or UAT logistics as of June 2020 for customers on Line of Code(LOC) pricing. All this will be timesheeted in the Development task itself since MRR is based on LOC and not on hours spent for the task. ***
-General 
-Any time you spend for the customer should be billed
-Think of it this way, how long would it take the customer to do the same thing we are doing for them?
-As a result, you can bill this time spent. 
-Any Customers/Consultants that raise concerns or questions about this separately billed hours can be directed to Cindey(cic) or Jigar(jam)
-How to Create a Ticket for a Change Request
+### General 
+1. Any time you spend for the customer should be billed
+2. Think of it this way, how long would it take the customer to do the same thing we are doing for them?
+3. As a result, you can bill this time spent. 
+4. Any Customers/Consultants that raise concerns or questions about this separately billed hours can be directed to Cindey(cic) or Jigar(jam)
+
+### How to Create a Ticket for a Change Request
 Use the template task pictured below
 Or you can request the consultant to create this ticket. 
 
