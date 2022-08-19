@@ -383,6 +383,7 @@ Assigned to you
 Reviewer the consultant of the customer
 Write a description that notes what the task is for
 Ideally, link back to the original task
+
 Change Request
 New Request vs. Change Request
 What is a change request?
