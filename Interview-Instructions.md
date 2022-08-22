@@ -76,75 +76,44 @@ There are a few things that one should pay attention to when performing these ev
 One of the ways to check for patterns would be to check the code in the Front End portion, as these problems are intended to be Odoo-specific and will test the critical thinking skills of the interviewees.  With this in mind, compare this to the answers in the Back End portion of the challenge to make an assessment.
 
 
+## Internship Interview Process (2 hours )
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Internship Interview Process (2 hours )
-
-45 Min Programming Problem 
-30 White Board 
-10 Minutes Pre/Post Intro
-Code reading (20 Minutes)
-5 Min
-10 Min
-Use from problems form below link and use candidate pad for this 
-https://github.com/jam-odoo/interview-problem/blob/main/code_reading.md
-
-
-ERD/UML  (15 Min)
-10 min + 5 QA
-Rapid Fire  (10 Min Max)
-They part of candidate review documents 
-BQ 5 min
-3 to 10 questions 
-They part of candidate review documents 
-Open Floor for Questions 
-Closing Notes
+- 45 Min Programming Problem 
+  - 30 White Board 
+  - 10 Minutes Pre/Post Intro
+- Code reading (20 Minutes)
+  - 5 Min
+  - 10 Min
+  - Use from problems form below link and use candidate pad for this 
+    - https://github.com/jam-odoo/interview-problem/blob/main/code_reading.md
+- ERD/UML  (15 Min)
+  - 10 min + 5 QA
+- Rapid Fire  (10 Min Max)
+  - They part of candidate review documents 
+- BQ 5 min
+  - 3 to 10 questions 
+  - They part of candidate review documents 
+- Open Floor for Questions 
+- Closing Notes
  
+## 45 Min Programming Problem Process 
 
-
-
-
-
-
-
-
-
-
-
-
-
-45 Min Programming Problem Process 
 Pre-interview Prepare : 
-Review resume in ATS (experience, tech stack, education, read cover letter
-Read  internal notes of the Recruiter (he/she asks series of questions to the candidate to get a general idea of candidate) 
-From ATS copy spad link and use the same old pad for exercises
-Choose the problem from https://github.com/jam-odoo/interivew-problem
-Arrive on time, be aware of your interview times
+- Review resume in ATS (experience, tech stack, education, read cover letter
+- Read  internal notes of the Recruiter (he/she asks series of questions to the candidate to get a general idea of candidate) 
+- From ATS copy spad link and use the same old pad for exercises
+- Choose the problem from https://github.com/jam-odoo/interivew-problem
+- Arrive on time, be aware of your interview times
 
 Introduce yourself and anyone else on call from Odoo side, give their position when introducing so candidates know whom they are talking to. 
 (some pep talk can be a good idea here: maybe talk about the weather or something current positive things, help is cheering up and act as a distraction)
 
-Overview of what does development services team  do, 
+#### Overview of what does development services team  do, 
 
 Example: Development services are responsible for creating tailored solutions or business process automation for any business need our customers and partner may have. The team is responsible for managing the Americas region which all the way from Brazil to Antarctica 
-Overview of Odoo Technology Stack :
+
+#### Overview of Odoo Technology Stack :
+
 Example: This tailored solution and business process automation are created using Odoo for Odoo, where Odoo is multitenant 3 tier architecture designed using PostgreSQL, Python, JavaScript, and Typescript. 
 
 (If you are taking notes then tell them that you are taking and bear with you meanwhile, do not leave candidate unattended leaves a negative impression)
@@ -157,26 +126,25 @@ What is Odoo or What is your understanding of Odoo so far?
 
 Why Odoo or Why do you want to work for an enterprise company or business company?
 
-
 Tech support Qs:
 
-Tell me about a time you had to face a tough bug or error and how you went about solving it?
+- Tell me about a time you had to face a tough bug or error and how you went about solving it?
 
 Can mix up questions depending on the Candidate's response. 
 
 Move on to the Exercise portion 35 min. 
 slse
-Prepared Real World example. 
-Can use any editor on your computer or on your browser. 
-You will be presenting your screen while you are writing the solution and you can present your screen, button in the lower right-hand corner of Google meet. 
-Don’t care about the best solution at first and if we have more time in the end we will focus on that but to begin with, we wanna focus on a working solution. We don’t want any hardcoded/static solution.
-You also won’t be allowed to use google or search for any syntax
-Please talk out loud about what you are thinking, we want to see what you are thinking and understand how you convert problems into solutions, we can help you if you are going in the wrong direction. 
-Your time would start as soon as you start reading the pad, let me know when you are ready and you can start by sharing screen
-Takedown starts time and stop time in pad start and stop time section.
+- Prepared Real World example. 
+- Can use any editor on your computer or on your browser. 
+- You will be presenting your screen while you are writing the solution and you can present your screen, button in the lower right-hand corner of Google meet. 
+- Don’t care about the best solution at first and if we have more time in the end we will focus on that but to begin with, we wanna focus on a working solution. We don’t want any hardcoded/static solution.
+- You also won’t be allowed to use google or search for any syntax
+- Please talk out loud about what you are thinking, we want to see what you are thinking and understand how you convert problems into solutions, we can help you if you are going in the wrong direction. 
+- Your time would start as soon as you start reading the pad, let me know when you are ready and you can start by sharing screen
+- Takedown starts time and stop time in pad start and stop time section.
 
 
-Post-exercise:
+#### Post-exercise:
 Cut everything from the pad so that becomes the final solution
 we also leave the pad empty.
 
