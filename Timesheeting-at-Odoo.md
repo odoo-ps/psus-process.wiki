@@ -63,13 +63,13 @@ This task is used to specific reason and you will be informer if  you can use it
 The days you are absent
 Examples: Sick leave, Doctor Appointments, Vacation
 
-2. PsUS Tech Quickstart
+### PsUS Tech Quickstart
 
 - [Trigram]Customer Name : Development Request
 The developments requested by customers
 Examples: Scripts, Business Flow Customization, Access Rights, Custom Fields, etc. 
 
-3. PSUS - Maintenance & Migration
+### PSUS - Maintenance & Migration
 - [Trigram]Customer Name : Bug Issue
 The bugs/issues with development requested by customers
 
@@ -80,7 +80,7 @@ The code migration requested by customers
 
 Examples: Moving from v11 to v14, Saas or SH customers 
 
-4. PSUS - Technical Support
+### PSUS - Technical Support
 - [Trigram]Customer Name : Call or Email Topic
 The technical call or email requested by customers
 
