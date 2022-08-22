@@ -98,7 +98,7 @@ One of the ways to check for patterns would be to check the code in the Front En
  
 ## 45 Min Programming Problem Process 
 
-Pre-interview Prepare : 
+#### Pre-interview Prepare : 
 - Review resume in ATS (experience, tech stack, education, read cover letter
 - Read  internal notes of the Recruiter (he/she asks series of questions to the candidate to get a general idea of candidate) 
 - From ATS copy spad link and use the same old pad for exercises
