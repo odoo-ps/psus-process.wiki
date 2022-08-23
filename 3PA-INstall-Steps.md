@@ -7,7 +7,7 @@
    1. You should already have github access in this case
 3. Create a development branch, fork from production
 4. Put 3PA code on development branch
-   1. [Modify the Manifest to cloc_exclude the 3PA module](https://www.odoo.com/documentation/15.0/developer/cli.html#processed-files)
+   1. [Modify the Manifest to cloc_exclude the 3PA module](https://www.odoo.com/documentation/15.0/developer/cli.html?highlight=cloc_exclude#with-the-database-option)
    2. Make sure the exclude is:
       1. "cloc_exclude": [‘**/*’]
    3. Sometimes the 3PA may already have exclude but it might not be the all exclude like the snippet we need above ^
