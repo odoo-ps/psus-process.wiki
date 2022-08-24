@@ -55,9 +55,31 @@
 
 ![image](https://user-images.githubusercontent.com/104387570/186529954-0ad7c914-eede-4873-bd7d-63379a8a0326.png)
 
-[How to create a development request during sales ?
-](https://youtu.be/AVIB-dEYIQE)
+[How to create a development request during sales ?](https://youtu.be/AVIB-dEYIQE)
 
 
+## Development Requests
+- All the development requests are managed under project “PSUS - Tech Quickstart”.
+  - Process Leader : Cindey ([cic@Odoo.com](mailto:cic@Odoo.com))
+- See if development request can be avoided by:
+  - Making customers try/use OOTB (out-of-the-box) Odoo
+  - Proposing work around (project app can be used in many different ways)
+  - See if they are willing to change their business process and save development cost.
+- Pay attention to following:
+  - Review your all developments when you are doing pipe review with your Coach/TL.
+  - All development requests must be reviewed and approved by a Coach/TL and Process Leader.
+  - Initially hours is simply estimate of hours given based on our experience for given feature(s), but a developer may end up using more or less hours. 
+    - The final hours that are charged to customer is based on hours spent on task (timesheets). 
+  - Once the task is in development the specification is frozen and no new changes(Scope Creep) are accepted, so please make sure customer review the final specification before they give it go.
+
+### How to start development request
+- To start new development request; make a copy of the [Development Template](https://www.odoo.com/web#id=2832993&cids=3&menu_id=4720&action=333&active_id=360&model=project.task&view_type=form)
+- Task title should follow the following naming conventions :
+  - [TRIGRAM] Customer Name : Quick Development Feature Title
+  - Video demo on topic at the end slide demonstrates how to create a request
+- To write development requirements specification follow development the request template from the Template task here:
+  - [[TEMPLATE] [TRIGRAM] Project Name : Feature Title](https://www.odoo.com/web?debug#id=1971657&action=333&active_id=360&model=project.task&view_type=form&menu_id=4720)  
+    - (please do not create your own version of specification templates or remove things that does you do not have to fill)
+  - Use numbering bullet (which can be used when detailed quote is required and also help in referencing something in chatter communication)
 
 
