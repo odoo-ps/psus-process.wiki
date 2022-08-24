@@ -82,4 +82,24 @@
     - (please do not create your own version of specification templates or remove things that does you do not have to fill)
   - Use numbering bullet (which can be used when detailed quote is required and also help in referencing something in chatter communication)
 
+All Developments must have the following fields set: 
+  - Sales Order Item (sale_line_id)
+  - Customer (partner_id)
+  - Extra Info > Parent Task (parent_id)
+  - Extra Info > Subscription (mnt_subscription_id)
+  - If any of above field(s) is not set, the task will not be moved forward and you will be requested to complete this first. 
+
+Once task is set done (i.e. deployed in production), do-not reopen or follow-up on original development request task,  instead create a maintenance request under “PSUS - Maintenance” for anything not working as expected a.k.a. Bug Ticket.
+
+“Estimation Reliability” lets you prepare a range of line count for the final solution using given estimated line count and also a range of hours that may be deducted from their pack. 
+
+Example: For a development with 10 Hours, ~160 LoC and 70% reliability (i.e. 30% is variable here) 
+
+- You can tell the customer the hours taken from the pack can be between 7.0 Hours (10.0 - (10.0*0.3)) to 13.0 Hours (10.0 + (10.0*0.3)) but on average it is 10.0 Hours 
+- Same with lines of code 112 LoC, 160.0 - (160.0*0.3) to 208 LoC, 160.0 - (160.0*0.3)
+- A reliability of at Least 7.0 hours and at Most 13.0 hours 
+
+
+
+
 
