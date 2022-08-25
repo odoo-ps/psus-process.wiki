@@ -99,6 +99,14 @@ Example: For a development with 10 Hours, ~160 LoC and 70% reliability (i.e. 30%
 - Same with lines of code 112 LoC, 160.0 - (160.0*0.3) to 208 LoC, 160.0 - (160.0*0.3)
 - A reliability of at Least 7.0 hours and at Most 13.0 hours 
 
+### User Acceptance Testing
+If we do not receive any feedback within six weeks of when the task enters User Acceptance Testing(UAT), the task will be canceled. 
+Any hours consumed to develop and test the development will still be consumed on the success pack. 
+No Maintenance Fee will be charged once the development has been canceled. 
+Upon customer request that the development is still required and feedback is provided, the development task can be reopened and resumed. 
+However, the task will be moved back to the Planning stage and will be pending the assignment of a developer with the current development lead time. 
+The previous developer may or may not be assigned to the same task.
+More hours may be consumed than the initial estimate when task is reopened.
 
 
 
