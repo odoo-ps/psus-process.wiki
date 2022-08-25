@@ -87,7 +87,7 @@ There are multiple ways to check
       - version-general_module_name-task_id-tri/quadgram
       - ex: “13.0-sale-2319423-cic” or “14.0-pos-2345338-kga” 
 6. Develop code for Development Request Locally
-7. NOTE: For New developers, request a code request from a Senior team member before zipping/installing for customer UAT
+7. NOTE: For New developers, request a code review from a Senior team member before zipping/installing for customer UAT
 8. Zip module directory
    - Terminal: 
       - sudo apt-get install zip
@@ -128,7 +128,7 @@ There are multiple ways to check
 8. Develop code for Development Request Locally
 9. Push code to branch
    - This code will show up now on SH
-10. NOTE: For new developers, request a code request from a Senior team member before pushing to staging for customer UAT
+10. NOTE: For new developers, request a code review from a Senior team member before pushing to staging for customer UAT
 11. Check which staging branch customer wants to use with their Consultant
     - Usually it is “dev-staging” if we created the project
     - If there is only one branch double check with consultant still
