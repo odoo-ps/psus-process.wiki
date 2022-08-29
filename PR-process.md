@@ -2,9 +2,9 @@
 
 *A programmer writes code that will work for a day, a software engineer writes code that will survive the challenges of time (maintainability, scalability,..)*
 
-All developments from every team member will go to STAGING via a pull request only.
+Every development from all team members will go to STAGING via a **pull request only**.
 
-It will be reviewed by other developers that will check the following rules:
+It will be **reviewed** by other developers according the following rules.
 
 ## When you're reviewing
 
