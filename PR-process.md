@@ -12,6 +12,18 @@ It will be reviewed by other developers that will check the following rules:
 
 Level 1 (Mandatory) - Tests are monkey patched 
 
+```
+import unittest
+
+from 9d00-addons: account. follow testsutestautimport TestUi as accountFollowupTestUiTestui
+
+@aunittest.skip( 'Need to adapt')
+def uni_pass(self):
+   pass
+
+accountFolloupTestUiTestUi.setUpClass = uni_pass
+```
+
 Level 2 (Optional) - Tests are fixed
 
 Level 3 (Optional) - Tests for complex logic are added
@@ -20,7 +32,7 @@ Level 3 (Optional) - Tests for complex logic are added
 
 Add PR link to original task 
 
-(image)
+![image](https://user-images.githubusercontent.com/104387570/187300501-349ae7b8-3b74-4b3c-829a-9de641a9643c.png)
 
 ### 3. Feature demo 
 
