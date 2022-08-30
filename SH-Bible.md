@@ -57,7 +57,7 @@ There are some cases where the customer or partner manages the SH project reposi
 
 ## Creating your development branch
 To create a new development branch for your development, you need to click the ‘+’ button on the project page, on the left pane, where the branches are, there is a section called “Development”, fork it from production and give it a name using the following structure:
-* **<odoo_version>-<task_id>-<consise_module_name_description>-<gram>**
+* **`<odoo_version>-<task_id>-<consise_module_name_description>-<gram>`**
 
 ## Moving Dev into UAT
 Once that your PR is approved, then you can merge your branch into the staging branch for **U**ser **A**cceptance **T**esting, you can do this by dragging your development branch to the staging branch, you should click on “Merge” on the pop up. However the best practice is to squash your commits to make the commit history cleaner.
@@ -86,10 +86,42 @@ Use the dev-staging if SH is managed by odoo.
 * **NOTE: Don’t Rebuild staging without confirming with the reviewer/customer in case SH is owned/managed by the customer.**
 ## Testing the bugfix
 Create a new development branch from production for your fix by clicking the ‘+’ button on the project page, under the “Development” section, and give it a name using the following structure:
-* **<odoo_version>-<task_id>-fix-<odoo_gram>**
+* **`<odoo_version>-<task_id>-fix-<odoo_gram>`**
   * I.e: 15.0-435244-fix-cvan
 * Once the fix is ready, merge your development branch into the designated staging branch, following the same steps as here: [Moving Dev into UAT](#Moving-Dev-into-UAT).
 * Send the url of the instance to the reviewer and ask for testing. Move the task to **UAT**.
 ## Applying the bugfix
 If the customer is satisfied with the fix you applied on the staging branch. Apply the same fix to the production following these steps: [Moving Dev into Production](#Moving-Dev-into-Production)
 
+# Upgrade
+For DB upgrades we need to have access to the SH project [Adding yourself to the SH project](#Adding-yourself-to-the-SH-project) as well as the Github repository ([Requesting access to repository](#Requesting-access-to-repository)). Once we have access to the project and the repository;
+## Code Upgrade
+* Create a new development branch from production for your fix by clicking the ‘+’ button on the project page, under the “Development” section, and give it a name using the following structure:
+* **`<odoo_version>-<task_id>-upgrade-<odoo_gram>`**
+  * I.e: 15.0-123456-upgrade-cvan
+* In case of migrating code from SaaS to SH (From [Code upgrade: Saas to SH](https://docs.google.com/document/d/1TTLwS_7W8UAszjwaDZptmGCts0cASS5aFRYMiEveNlo/edit)):
+1. Convert fields and models from XML to PY.
+  * Create a model.py file for every new model or standard model that has fields added.
+  * Rename x_ models by removing the x_ prefix, and replacing _ with . (except when a model without x_ already exists).
+  * Rename fields by removing the x_ prefix. (Except when a field without x_ already exists).
+  * If the models/fields are not in English, you can translate them (it's recommended to leave a comment next to the model/field with its previous name, so you can find it easily in case there are references to it). This is NOT mandatory, it's just improvement for the developers, not for the customer. If it's likely to create more work than advantages, avoid it, or leave it for the end. (You might need to fix views, reports, templates, translations, actions, ...).
+2. Everything that uses models/fields should be adapted to use the new name. 
+  * E.g.: domains, views, filters, ...
+3. Convert Server Action from XML to PY with comment (E.g.: #SA756 for server action 756):
+  * Move the Server Action to the corresponding model.py file (create a new file if necessary).
+  * Replace call to actions for the model method.
+  * Pay attention, some Server Actions could have been created to update every model record after development and might not be required anymore.
+  * Upgrade Server Actions that are not declared in the modules are referenced in views/code.
+4. Apply flag ‘imported’: False to the module __manifest__ in case an importable module is being converted to a python module.
+## Setting up staging branch
+You may need a new staging branch if there is only one staging branch available with old changes made by the client or partner that are not up to date with production.
+* **DO NOT Delete** the current staging branch - move it to Development instead.
+* Check how many staging branches the customer is paying for under the Settings tab up top.
+  * If they have extra branches that are not being used
+    * Create a new staging branch by forking production.
+  * If they do not have extra staging branches
+    * Ask BSA first if it’s okay to drop and move a new dev branch up as the upgrade branch for upgrade staging testing
+    * They may want to make a backup or have the customer purchase another staging branch(we recommend they have at least 2, one for the upgrade testing and one for functional testing)
+* Staging branch Naming convention should follow:
+  * **`<version>-upgrade-test`**
+    * `ex: 15.0-upgrade-test`
