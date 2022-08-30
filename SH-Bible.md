@@ -87,7 +87,7 @@ Use the dev-staging if SH is managed by odoo.
 ## Testing the bugfix
 Create a new development branch from production for your fix by clicking the ‘+’ button on the project page, under the “Development” section, and give it a name using the following structure:
 * **`<odoo_version>-<task_id>-fix-<odoo_gram>`**
-  * I.e: 15.0-435244-fix-cvan
+  * I.e: `15.0-435244-fix-cvan`
 * Once the fix is ready, merge your development branch into the designated staging branch, following the same steps as here: [Moving Dev into UAT](#Moving-Dev-into-UAT).
 * Send the url of the instance to the reviewer and ask for testing. Move the task to **UAT**.
 ## Applying the bugfix
@@ -98,7 +98,7 @@ For DB upgrades we need to have access to the SH project [Adding yourself to the
 ## Code Upgrade
 * Create a new development branch from production for your fix by clicking the ‘+’ button on the project page, under the “Development” section, and give it a name using the following structure:
 * **`<odoo_version>-<task_id>-upgrade-<odoo_gram>`**
-  * I.e: 15.0-123456-upgrade-cvan
+  * I.e: `15.0-123456-upgrade-cvan`
 * In case of migrating code from SaaS to SH (From [Code upgrade: Saas to SH](https://docs.google.com/document/d/1TTLwS_7W8UAszjwaDZptmGCts0cASS5aFRYMiEveNlo/edit)):
 1. Convert fields and models from XML to PY.
   * Create a model.py file for every new model or standard model that has fields added.
@@ -124,4 +124,4 @@ You may need a new staging branch if there is only one staging branch available 
     * They may want to make a backup or have the customer purchase another staging branch(we recommend they have at least 2, one for the upgrade testing and one for functional testing)
 * Staging branch Naming convention should follow:
   * **`<version>-upgrade-test`**
-    * `ex: 15.0-upgrade-test`
+    * ex: `15.0-upgrade-test`
