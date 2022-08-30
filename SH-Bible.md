@@ -1,5 +1,4 @@
-# SH Bible
-## Odoo.sh branch management policies
+# Odoo.sh branch management policies
 Our goal of this policy is to avoid BSAs losing any configuration or data that was created during testing in the staging branches. We want to maintain the work that has been put into implementation while also giving the developer a place to work and finish their task as smoothly as possible. 
 
 Developers may need to rebuild staging branches for different reasons, some being: the code will need to be pulled to a new database, the data on the staging branch is outdated and needs to pull a new copy from production, upgrade requires restoring a dump for testing, etc. 
@@ -30,7 +29,7 @@ The specified staging branch will come with the following rules:
 * The developer can/will Rebuild the staging branch at any time without prior notice as required
 * The developer will be pushing code to the branch as required
 * The developer may change staging branch configuration and create random data for  testing in the staging branch
-### Summary
+## Summary
 * If a customer has only one staging branch then the Odoo Developers are required to make a manual backup of the staging branch before rebuilding as a precaution. This way if it ever needs to be restored, we do have a copy of the data. Important note here, this manual backup may increase their storage usage and also on SH, manual backups are kept for only 7 days. 
 * If a customer has more than one staging branch then, the Odoo Developers will always use a staging branch named “dev-staging” unless a specific branch name is specified in the task. The developer will not make any manual backup of this branch and may rebuild the branch as required. No configuration should be done on this branch for testing purposes. This branch should not have stale data, i.e. older than one month.
 It is the BSA's responsibility to educate customers on how these branches are managed and the rules around it.
