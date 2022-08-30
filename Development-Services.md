@@ -100,14 +100,85 @@ Example: For a development with 10 Hours, ~160 LoC and 70% reliability (i.e. 30%
 - A reliability of at Least 7.0 hours and at Most 13.0 hours 
 
 ### User Acceptance Testing
-If we do not receive any feedback within six weeks of when the task enters User Acceptance Testing(UAT), the task will be canceled. 
-Any hours consumed to develop and test the development will still be consumed on the success pack. 
-No Maintenance Fee will be charged once the development has been canceled. 
-Upon customer request that the development is still required and feedback is provided, the development task can be reopened and resumed. 
-However, the task will be moved back to the Planning stage and will be pending the assignment of a developer with the current development lead time. 
-The previous developer may or may not be assigned to the same task.
-More hours may be consumed than the initial estimate when task is reopened.
+- If we do not receive any feedback within six weeks of when the task enters User Acceptance Testing(UAT), the task will be canceled. 
+- Any hours consumed to develop and test the development will still be consumed on the success pack. 
+- No Maintenance Fee will be charged once the development has been canceled. 
+- Upon customer request that the development is still required and feedback is provided, the development task can be reopened and resumed. 
+  - However, the task will be moved back to the Planning stage and will be pending the assignment of a developer with the current development lead time. 
+  - The previous developer may or may not be assigned to the same task.
+  - More hours may be consumed than the initial estimate when task is reopened.
 
+[How to create a development request when implementing a quickstart project?](https://www.youtube.com/watch?v=ecglLX92G2o)
 
+## Maintenance
+
+- All the development maintenance requests are managed under project “PSUS - Maintenance”. 
+  - Process Leader : Keyur Gajjar ([kga@odoo.com](mailto:kga@odoo.com))
+- Maintenance covers [Bug](https://en.wikipedia.org/wiki/Software_bug) fixes for development done based on specifications on the tasks under project PSUS - Tech Quickstart and customer is paying ongoing maintenance.
+  - Be careful of scope creep (Anything outside of original spec on ‘PSUS - Tech Quickstart’ task is scope creep)
+  - If customer not paying maintenance fee in any manner then the Bug is not covered under maintenance and task should be created under **PSUS - Technical Support**
+
+- Pay attention to following:
+  - Include original task URL reference in the Maintenance request. 
+  - This is same as /help, so include screenshot/video and give use cases on how to reproduce this with test database you/customer tested on. (we can not figure everything for one line explanation or just a screenshot)
+  - Follow-up with the developer who originally developed the task.
+
+- How to Start new maintenance request:
+  - Make a copy of the following template task : [[BUG TEMPLATE] [TRIGRAM] Customer Name : Title of the bug](https://www.odoo.com/web#id=2614876&cids=3&menu_id=4720&action=333&active_id=3137&model=project.task&view_type=form)
+  - Task title should follow the following naming conventions :
+    - [TRIGRAM] Customer Name : Bug Title
+      - i.e. [KGA] Electronics123 : Search is missing
+    - Video on next slide demonstrate how to create a request
+  - When creating Upgrade request make sure no parent task is set, if you will set quickstart parent task then you will see false billing hours on task
+
+[How to create a maintenance request for existing development?](https://youtu.be/UGzavmOCquc)
+
+### Upgrade vs Migration
+
+An **Upgrade** is switching to newer version of Odoo: 
+  - (e.g., Odoo 14.0 to Odoo 15.0)
+
+**Migration** reflects following:
+- Migration/Moving from another System/ERP to Odoo.
+
+**Upgrade** of a database that contains custom modules is a 2 step process
+1. Standard Database Upgrade (Handled by Upgrade team https://upgrade.odoo.com/)
+2. Custom Code Upgrade (details in next slide)
+
+Additional Reference:
+- [Service Level Agreement.](https://www.odoo.com/documentation/master/administration/upgrade.html#upgrade-sla)
+
+### Code Upgrade
+
+- All the code upgrade requests are managed under project “PSUS - Maintenance”.
+  - Process Leader : Keyur Gajjar ([kga@odoo.com](mailto:kga@odoo.com))
+- Code Upgrade covers upgrade of the code to newer version of Odoo based on specification on the tasks under project PSUS - Tech Quickstart and paying maintenance actively.
+  - If target version has some feature dropped/removed and If technical team used those feature in development then developers will try their best to make it compatible to the target version.
+    - It may require success pack hours in order to re-engineer the initially developed solution.
+
+- Pay attention to following :
+  - Include URLs reference of all development task(s) from PSUS - Tech Quickstart that will needs to be upgraded.
+  - Code upgrade will be done with target standard odoo version before it can be tested with upgraded database.
+  - Request code upgrade at the same time of requesting test upgrade.
+  - Code upgrade has about 4 to 5 week of lead time before one can start working on it.
+
+- What if the customer is not paying Maintenance for a PSUS development?
+  - If customer is not paying maintenance fee ($5/Hour) or LOC MRR, then it’s not covered under Maintenance, hence we can not provide the code upgrade service. 
+  - Customer has the following options in that case:
+  - Customer can do the upgrade themselves
+  - Customer can work with a Partner to upgrade
+  - If the Customer wants PSUS team to upgrade, they will have to pay LOC maintenance for the past missing months and also agree to pay LOC maintenance in the future
+    - Ref: [Odoo Enterprise Standard Charges](https://www.odoo.com/documentation/master/legal/terms/enterprise.html#standard-charges)
+  - If the request is from Partner, then we can provide this service using partner’s Success Pack
+    - No Maintenance will be required
+    - No Estimate of hours needed will be given, hours to upgrade the code can vary
+
+- How to To start code upgrade request:
+  - Create a task in PSUS - Maintenance by making a copy of the following template task : [[CODE UPGRADE TEMPLATE][TRIGRAM] Customer Name : vXX.X(platform) to vYY.Y(platform)](https://www.odoo.com/web?debug=true#id=2496020&cids=3&menu_id=4720&action=333&active_id=3137&model=project.task&view_type=form)                   
+  - Task title should follow the following naming conventions :
+    - [TRIGRAM] Customer Name : vXX.X(platform) to vYY.Y(platform)  
+      - i.e. [KGA] Tap Electronics : v12.0 (SH) to v15.0 (SH)
+    - Video demo on next slide demonstrate how to create a request
+  - When creating Upgrade request make sure no parent task is set, if you will set quickstart parent task then you will see false billing hours on task
 
 
