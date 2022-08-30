@@ -75,7 +75,21 @@ You can do so from your CLI by issuing the following steps:
 * Go to Apps inside the Odoo instance using debug mode, select “Update Apps list” then find your module and install it. There you can test your development and, if working correctly. 
 * In case you need to make changes you should Never commit changes directly to the staging branch, in case you need to make modifications, you should make them on your dev branch and do the merge process again.
   * Tip: By going to the “Editor” tab on the staging branch, you will find your code under the /src/user directory, here you could test out some small changes to test small fixes with the staging data without having to go through the whole process by modifying a part of your code, then under the “Odoo” tab of the editor, you can click on “Update current module” and it will update the code on the branch. **However be aware that these changes won't take effect on the Github branch**, and all of these modifications should be made to test solutions that should end up on your dev branch while doing the merge process again. If the branch rebuilds, **all these changes will be lost**.
-# Moving Dev into Production
+## Moving Dev into Production
 The process of moving to production is almost the same as the move to staging, just, instead of merging into staging, merge your dev branch into the production branch. Once the merge is done Go to **Apps inside the Odoo instance using debug mode**, select “**Update Apps list**” then find your module and install it.
+# Bug Fix Flow in SH
+To start the bugfix flow, first, we have to add ourselves to the SH project in order to start working on it, to do so, follow these steps: [Adding yourself to the SH project](#Adding-yourself-to-the-SH-project)
 
+If the project is not hosted by Odoo, ask the reviewer for Github access ([Requesting access to repositories not owned by Odoo](#Requesting-access-to-repositories-not-owned-by-Odoo)) in order to provide a fix. This should not block you from reproducing the issue. Ask the reviewer for which staging to use for reproducing the issue.
+Use the dev-staging if SH is managed by odoo.
+* It is advisable to rebuild dev-staging, so that you will have fresh data from production to test. This will also match the steps to reproduce in the task description.
+* **NOTE: Don’t Rebuild staging without confirming with the reviewer/customer in case SH is owned/managed by the customer.**
+## Testing the bugfix
+Create a new development branch from production for your fix by clicking the ‘+’ button on the project page, under the “Development” section, and give it a name using the following structure:
+* **<odoo_version>-<task_id>-fix-<odoo_gram>**
+  * I.e: 15.0-435244-fix-cvan
+* Once the fix is ready, merge your development branch into the designated staging branch, following the same steps as here: [Moving Dev into UAT](#Moving-Dev-into-UAT).
+* Send the url of the instance to the reviewer and ask for testing. Move the task to **UAT**.
+## Applying the bugfix
+If the customer is satisfied with the fix you applied on the staging branch. Apply the same fix to the production following these steps: [Moving Dev into Production](#Moving-Dev-into-Production)
 
