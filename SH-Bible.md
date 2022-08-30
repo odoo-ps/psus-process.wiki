@@ -34,5 +34,48 @@ The specified staging branch will come with the following rules:
 * If a customer has more than one staging branch then, the Odoo Developers will always use a staging branch named “dev-staging” unless a specific branch name is specified in the task. The developer will not make any manual backup of this branch and may rebuild the branch as required. No configuration should be done on this branch for testing purposes. This branch should not have stale data, i.e. older than one month.
 It is the BSA's responsibility to educate customers on how these branches are managed and the rules around it.
 
+# Creating a new SH Project
+[Creating a new SH Project](https://docs.google.com/document/d/1uXA_GnHJwtv6A8l0XAGJle1a3j43Cex_tMATHL2oAQU/edit#)
+# Developments (Customizations)
+## Adding yourself to the SH project
+* Go to the db’s support page: <business_url>/_odoo/support using incognito (or similar based on browser) 
+* Log in using your Odoo credentials
+* Note: Don’t use: [gram@odoo.com](mailto:gram@odoo.com), just use your gram on the user field.
+* Impersonate a user with admin privileges (Users with stars).
+* Once on the project page, go to the Project settings, and under contributors add your github username.
+* Log out, and log in again in odoo.sh with your credentials, and the project should be under your username>My Projects.
+
+## Requesting access to repositories not owned by Odoo
+There are some cases where the customer or partner manages the SH project repository, when this is the case we won’t be able to create new development branches (Or git operations for that matter) on the project, so we need to ask for repo access to the BA of the project.
+
+* Check if Github Collaborator Access needs to be requested
+  * Tip: A quick way to find out if the github repository is owned by us, is to check the project name on the top right corner of the SH project. If it starts with ‘odoo-ps’, the PSUS team owns it and all of us should have access.
+  * If this is not the case: 
+    * Mark the task as blocked (Kanban stage **Red**) if it has been a while
+    * Recommendation: Schedule an activity to follow up.
+* Tip: Another quick way to find the repo linked to the project, is to go to any of the branches on the SH project, and on it’s history you can click on any of the commits made on that branch, that’ll lead you to the commit on Github, there you can navigate to the repository itself, if you encounter a 404 error, the repo is private, and you don’t have access, sometimes they are visible but until they add you as a contributor you won’t be able to create the branch for your dev.
+
+## Creating your development branch
+To create a new development branch for your development, you need to click the ‘+’ button on the project page, on the left pane, where the branches are, there is a section called “Development”, fork it from production and give it a name using the following structure:
+* **<odoo_version>-<task_id>-<consise_module_name_description>-<gram>**
+
+## Moving Dev into UAT
+Once that your PR is approved, then you can merge your branch into the staging branch for **U**ser **A**cceptance **T**esting, you can do this by dragging your development branch to the staging branch, you should click on “Merge” on the pop up. However the best practice is to squash your commits to make the commit history cleaner.
+
+You can do so from your CLI by issuing the following steps:
+
+* Commit all your changes into your dev branch before the merge.
+* Git pull, to ensure that your repo is up to date.
+* Move into the staging branch by using `git [switch | checkout] <branch_name>`
+  * Example: `git switch staging`
+* Issue the `git merge: git merge <your_dev_branch> --squash`
+  * In some cases there might be merge conflicts, you must resolve them before finishing the merge, VScode and other IDEs have great tools to solve conflicts.
+  * If there are no conflicts, you must add your changes using `git add .` and then `commit` and `push` your changes.
+* Once the merge is complete the staging branch will update.
+* Go to Apps inside the Odoo instance using debug mode, select “Update Apps list” then find your module and install it. There you can test your development and, if working correctly. 
+* In case you need to make changes you should Never commit changes directly to the staging branch, in case you need to make modifications, you should make them on your dev branch and do the merge process again.
+  * Tip: By going to the “Editor” tab on the staging branch, you will find your code under the /src/user directory, here you could test out some small changes to test small fixes with the staging data without having to go through the whole process by modifying a part of your code, then under the “Odoo” tab of the editor, you can click on “Update current module” and it will update the code on the branch. **However be aware that these changes won't take effect on the Github branch**, and all of these modifications should be made to test solutions that should end up on your dev branch while doing the merge process again. If the branch rebuilds, **all these changes will be lost**.
+# Moving Dev into Production
+The process of moving to production is almost the same as the move to staging, just, instead of merging into staging, merge your dev branch into the production branch. Once the merge is done Go to **Apps inside the Odoo instance using debug mode**, select “**Update Apps list**” then find your module and install it.
 
 
