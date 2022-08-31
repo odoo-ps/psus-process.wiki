@@ -1,4 +1,4 @@
-### Find the code of the project
+First step is to find the code of the project depending of the platform
 
 SAAS
 
