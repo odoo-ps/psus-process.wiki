@@ -125,3 +125,68 @@ You may need a new staging branch if there is only one staging branch available 
 * Staging branch Naming convention should follow:
   * **`<version>-upgrade-test`**
     * ex: `15.0-upgrade-test`
+## Upgrading Staging Branch
+To stage the upgrade process on the staging branch, we need to upgrade it. There are two options;
+### Using the Upgrade tab on SH
+* You can go to the staging branch that you’re planning to upgrade, and there should be an “Upgrade” Tab for the branch, click on it and you should see an upgrade wizard asking for a “Target Version”.
+* Once you select the version, SH will retrieve the latest production backup and upload it to https://upgrade.odoo.com/.
+  * While upgrading the tab will show the upgrade logs so that you can see the process.
+* **If the upgrade request is successful** it should reach a stage where it will require merging the custom upgraded code, follow this guide to do so [Moving Development into UAT](#Moving-Dev-into-UAT)
+  * It’s worth noting that this upgrade tool will rebuild the staging branch on every new commit, so If the build fails when merging to the staging branch, you can fix the code and merge it again until the build is successful.
+* **If the upgrade request fails**, the process on upgrade.odoo.com will require manual intervention, so create a ticket on https://odoo.com/help
+  * Select the “**An Issue related to my Upgrade(Test)**” option.
+  * For more information: https://www.odoo.com/documentation/15.0/administration/upgrade/odoo_sh.html#odoo-sh
+* Once the staging branch is up and running with the migrated code, you can send the URL of the DB to the reviewer of the task so that they can start the **UAT** process.
+### Bug Fixes and UAT Feedback
+You should follow up on the task every two weeks for feedback or issues, it is recommended to schedule activities with consultant or account manager.
+
+If you receive feedback from the customer, request steps to reproduce the issue, photos and videos that display the issue as well as expected behavior and check if this is standard Odoo behavior or new behavior from new version features. 
+
+If the issue is coming from a customization, fix the bug and push the changes to the staging branch. If the issue is not coming from customizations ping Keyur (KGA) and he’ll take over it from there.
+
+
+### Tips
+* Sometimes especially when upgrading from an old version, some computed/related fields might cause performance issues if they were done incorrectly through Studio. So it is a good idea to review all these fields to check if they are stored, in case they are this value should be set to False. First double check with the BA the intention behind those fields and make the field modifications on the staging branch, let the BA know of the changes so that the customer and BA can test out functionally if everything is working as intended. 
+* In case a performance issue is reported you can monitor the performance of the staging branch by going to the branch on the SH project, and clicking on the “Monitor” tab, there you will see two options;
+  * Resource monitoring, where you’ll be able to visualize performance metrics such as CPU utilization, memory usage, etc…. This can be useful to debug the issue, however you can use the profiler as well.
+  * Profiler: The profiler is a tool that lets you see a flame graph of all the processes running in a given period of time on the SH instance. As well as a breakdown of subprocesses of a given process. I.e if you start the profiler, and then reproduce the bug, you will be able to see the breakdown of processes all the way through the SQL calls queries to the DB, so it is easier to visualize if a process is taking too much time to execute.
+    * To start the profiler, click on the “Start profiler” button, go to the db, reproduce the bug(s) and when you are done, click on the “Stop Profiler” button.
+    * A new record should display on the Monitor page displaying when the profiler ran, there you should be able to see an “Open Flamegraph” button, click on it and you’ll see the process breakdown mentioned earlier.
+## Upgrading Production
+### Schedule the upgrade
+* Schedule to do the final Production Upgrade during a specific day/time
+  * Only schedule on **Monday, Tuesday, Wednesday, Thursday**
+Preferably Tuesday or Wednesday
+  * Schedule a downtime for 2+ hours depending on how complex the migration is
+    * ex: More custom code/larger database > longer down time
+    * Check upgrade request process duration to have an Idea of hours.
+* Rehearsal for SH Production Upgrade.
+  * One should do another test upgrade a day before doing the production upgrade to make sure that everything goes as expected. 
+  * Rehearsal is just another test upgrade, follow the same steps as on [Setting Up Test Instance + Installing Upgraded Development](https://docs.google.com/document/d/1sCxZ43NSdbpxVhsK3yRC97H1JJyHOXXiYq6lmmVOJEE/edit#heading=h.jo8sqjjoktg7)
+  * Expected result is Successful(Green) build once you merge the upgraded code with the Staging.
+### Do the upgrade
+When all the necessary tests have been completed by the customer and BAs, and everything seems to be working as expected, **Production branch will be unavailable throughout the process**;
+* Exit the upgrade mode on the staging branch
+* Navigate to the production branch>Upgrade tab
+  * Select the target version and click on “Test Upgrade”, the upgrade process will start as soon as the branch gets a new commit so in this stage merge the upgraded code into production.
+  * SH will create the latest production backup and upload it to upgrade.odoo.com
+* You will be able to see the process on the “Upgrade” tab on the production branch.
+* The process should finish with a Yellow/Green build if everything goes well.
+* In case something goes wrong, the process will revert back to the original production version.
+* For more information: https://www.odoo.com/documentation/15.0/administration/upgrade/odoo_sh.html#odoo-sh
+# Access
+## SSH Access
+* To gain access to any instance of an SH project, you must use an SSH key, you can use the same ones that are used for Github authentication or generate new ones following this guide: https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key
+* If new keys are used, then you can add them to your profile in SH by clicking your username on the project page>Profile at the bottom of the pop up (See image below).
+  * Here you can either import your Github keys or paste a new one.
+    * Note that the content you should be pasting is the information on the .pub file generated when the ssh keys were created.
+* With the SSH key saved, you can click on any of the instances on the SH project and on the upper right corner click on the “SSH” tab, and copy the SSH command. If done correctly once you paste the command on your terminal, you should now be on the instances environment.
+## SCP: Moving files from and to SH Instance.
+SCP (secure copy) is a command-line utility that allows you to securely copy files and directories between two locations. It uses SSH access to an instance to copy files from your local machine to a remote one and vice versa.
+
+* Copy from local machine to remote (I.e SH instance): 
+    * `scp path_to_file.txt remote_username@remote_ip_or_domain:/remote/directory`
+    * Example: `scp /home/emab/test.xml [4211951@cubecare.odoo.com](mailto:4211951@cubecare.odoo.com):/home/odoo/`
+* Copy from remote machine to local:
+    * `scp remote_username@remote_ip_or_domain:/path/to/file local/directory`
+    * Example: `scp [4211951@cubecare.odoo.com](mailto:4211951@cubecare.odoo.com):/home/odoo/test.xml /home/emab`
