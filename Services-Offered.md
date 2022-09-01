@@ -173,7 +173,7 @@ Additional Reference:
     - No Maintenance will be required
     - No Estimate of hours needed will be given, hours to upgrade the code can vary
 
-- How to To start code upgrade request:
+- How to start code upgrade request:
   - Create a task in PSUS - Maintenance by making a copy of the following template task : [[CODE UPGRADE TEMPLATE][TRIGRAM] Customer Name : vXX.X(platform) to vYY.Y(platform)](https://www.odoo.com/web?debug=true#id=2496020&cids=3&menu_id=4720&action=333&active_id=3137&model=project.task&view_type=form)                   
   - Task title should follow the following naming conventions :
     - [TRIGRAM] Customer Name : vXX.X(platform) to vYY.Y(platform)  
@@ -181,4 +181,4 @@ Additional Reference:
     - Video demo on next slide demonstrate how to create a request
   - When creating Upgrade request make sure no parent task is set, if you will set quickstart parent task then you will see false billing hours on task
 
-
+[]()
