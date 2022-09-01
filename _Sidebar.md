@@ -2,7 +2,7 @@
 # The team
 [Who are we? What do we do?](https://github.com/odoo-ps/psus-process/wiki/Who-are-we%3F-What-do-we-do%3F) <br/>
 [Services offered](https://github.com/odoo-ps/psus-process/wiki/Services-Offered) <br />
-[People](https://drive.google.com/file/d/10dhP_cMmfU1VqQVJUVLlbi2o5-PR2QHR/view) <br/>
+[People](https://github.com/odoo-ps/psus-process/wiki/Who-are-we%3F-What-do-we-do%3F#team-members) <br/>
 
 # Team processes
 
