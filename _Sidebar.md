@@ -1,43 +1,44 @@
 # [Home](https://github.com/odoo-ps/psus-process/wiki)
 # The team
-[Who are we? What do we do?]() <br/>
-[Services offered]() <br />
-[People]() <br/>
+[Who are we? What do we do?](https://github.com/odoo-ps/psus-process/wiki/Who-are-we%3F-What-do-we-do%3F) <br/>
+[Services offered](https://github.com/odoo-ps/psus-process/wiki/Services-Offered) <br />
+[People](https://drive.google.com/file/d/10dhP_cMmfU1VqQVJUVLlbi2o5-PR2QHR/view) <br/>
 
 # Team processes
 
 ### Tech Quickstart (cic)
-[Differences between SaaS, SH, On Premise]() <br/>
-[How do I know where the customer is hosted?]() <br/>
-[Support Page]() <br/>
-[Development process with Saas]() <br/>
-[Development process with SH]() <br/>
-[Development process with On Premise]() <br/>
-[Script development process with Saas]() <br/>
-[Script development process with SH]() <br/>
-[Script development process with On Premise]() <br/>
-[Development Process Tips]() <br/>
-[Development Rules Tips]() <br/>
-[SPS Commerce Options]() <br />
-[Staging Branch Rules]() <br/>
+[What we can develop in SaaS, SH and On Premise](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#what-we-can-develop-in-saas-sh-and-on-premise) <br/>
+[How do I know where the customer is hosted?](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#is-a-customer-on-saas-sh-or-on-premise) <br/>
+[Support Page](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#how-to-sign-onto-the-support-page) <br/>
+[Development process with Saas](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#saas-development-process) <br/>
+[Development process with SH](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#sh-development-process) <br/>
+[Development process with On Premise](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#on-premise-development-process) <br/>
+[Script development process with Saas](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#saas-script-development-process) <br/>
+[Script development process with SH](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#sh-script-development-process) <br/>
+[Script development process with On Premise](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#on-premise-script-development-process) <br/>
+[Development Process Tips](https://github.com/odoo-ps/psus-process/wiki/Custom-dev:-Saas-vs-SH-vs-OnPrem#development-process-tips) <br/>
+[Development Rules](https://github.com/odoo-ps/psus-process/wiki/Development-Rules#psus---tech-quickstart-infopolicies) <br/>
+[SPS Commerce Options](https://github.com/odoo-ps/psus-process/wiki/SPS-Commerce-Options) <br />
+[Staging Branch Rules](https://github.com/odoo-ps/psus-process/wiki/Staging-Branch-Rules) <br/>
+[Stages of a development](https://github.com/odoo-ps/psus-process/wiki/Stages-of-a-development) <br />
 
 ### Tech Support (brc)
-[3PA Install Steps]() <br/>
-[Technical Support Guide]() <br/>
-[Transfer repo to customer]() <br />
+[3PA Install Steps](https://github.com/odoo-ps/psus-process/wiki/3PA-Install-Steps) <br/>
+[Technical Support Guide](https://github.com/odoo-ps/psus-process/wiki/Technical-Support-Guide) <br/>
+[Transfer branch to customer (SaaS](https://github.com/odoo-ps/psus-process/wiki/Transfer-branch-from-ps-custom-to-psus-custom) <br />
+[Transfer repo to suctomer (SH)](https://github.com/odoo-ps/psus-process/wiki/Transferin-SH-Github-from-PSUS-to-Customer-Partner) <br />
 
-### Maintenance (kgq)
-[Code Upgrade Process]() <br/>
+### Maintenance (kga)
+[Code Upgrade Process](https://github.com/odoo-ps/psus-process/wiki/Code-Upgrade-Process) <br/>
 
 ### Pre-Sales (bmu)
 
 ### Misc
-[Interview instructions]() <br/>
-[PR process]() <br/>
+[Interview instructions](https://github.com/odoo-ps/psus-process/wiki/Interview-Instructions) <br/>
+[PR process](https://github.com/odoo-ps/psus-process/wiki/PR-process) <br/>
 
 # Technical and Functional
-[SH Bible]() <br/>
-[Difference between Development and Customization]() <br/>
-[Development Lead Time]() <br/>
-[Stages of a development]() <br/>
-[Timesheeting at Odoo]() <br/>
+[SH Bible](https://github.com/odoo-ps/psus-process/wiki/SH-Bible) <br/>
+[Difference between Development and Customization](https://github.com/odoo-ps/psus-process/wiki/Difference-between-development-and-customization) <br/>
+[Development Lead Time](https://github.com/odoo-ps/psus-process/wiki/Development-Lead-Time) <br/>
+[Timesheeting at Odoo](https://github.com/odoo-ps/psus-process/wiki/Timesheeting-at-Odoo) <br/>
