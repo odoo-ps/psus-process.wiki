@@ -1,6 +1,6 @@
 ## Introduction 
 
-PSUS Tech is Odoo's best department, if you are in the team, you are among the luckiest humans on the planet! We are a team of about 60 developers, distributed in Buffalo, Mexico City and San Francisco. Our manager is Jigar (jam) , he supervises our work and makes sure everything runs smoothly.
+This is an introduction to what we do at Odoo's best department, PS-Tech, if you are in the team, you are among the luckiest humans on the planet! We are a team of about 60 developers, distributed in Buffalo, Mexico City and San Francisco. Our manager is Jigar (jam) , he supervises our work and makes sure everything runs smoothly.
 
 ## What do we do? 
 
