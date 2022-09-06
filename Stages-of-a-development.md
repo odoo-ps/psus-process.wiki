@@ -1,6 +1,275 @@
-|      | | Requirements | Tech Review | Scoping | Planning | Development | UAT | Deployed | Done | Cancelled |
-| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | 
-| Time in weeks | | 2 | 1 | 8 | 2 | ~ | 6 | | | | |
-| Time Notes | | Consultant Finish Specification Request Approval from Team Lead | May take longer if we need more details or followup form Consultant | If no update in eight week task will be cancelled | Depending on Lead time and size of development this may takes longer or shorter | As long as development requires based on estimated time and developer planning | If development not tested in 6 weeks then MRR will be added manually | Development is deployed in production and we can add maintenance to subscription  | | | |
-| Usage Notes | | All new development request are created in stage. Each task required review from your Coach/Teal leader/Task reviewer, so as your task is ready log note and tag responsible to reviews the task  | This stage can be used by technical reviewer for putting task in this stage while they are reviewing it and gathering additional information. Consultant will require to followup on required subjects asked | Once task is estimated customer will have time to make the decision that if they want move ahead with development or not. The task will be staged for 4 to 6 weeks and and if task is no update during this time the it will be closed. When a request is cancelled, the install planned hours will be set to zero so parent task will not show change of hours. Cancelled request can be always re-open; if their is no change in specification if not it will be in requirements again. | Stage is used for queuing dev tasks before a developer starts working on them. Usual lead time here  is 1 to 2 weeks but this may vary on work load. Note that requirements specification is now frozen to what has been sent to customer in email and no new change request will be accepted, and if their is change request before we start development then we will estimate and will start from requirements stage and will go through approval. | All Active feature development that all developer working can be seen here. Development will not be ready at given hours estimate in time frame as developer has many other work they work in parallel so they plan their work according. Note that requirements specification is now frozen now, no new change request or scope screep will be accepted any more, for new requirements please start new task. | Stage for tasks under user acceptance testing. This stage is time sensitive, after six weeks for life in functional review that such task will be moved to UAT stage adding maintenance fee ($ 5 per hours spend per month) for total hours spend on task | stage is used to park task when development is deployed to production. Within week task will be moved to Done and maintenance will be added | Task has reached end of life cycle. Odoo has successfully delivered what was asked <br>  Maintenance and Migration <br> - For Any future bug, functional consultant is required to create new task in "PS - US Technical Support"" with this is in reference. <br> - For Any future feature enhancements, functional consultant is required to create new task in "Ps - US Tech Quickstart" with this is in reference and change request. <br> - For any future version migration functional consultant is required to create new task in ""PS - US Technical Support" with this is in reference." | - All task cancelled will be collected here. <br> - task from cancel stage can be re-opened by putting task in requirements stage  again. | 
-||||||||||||
+# Requirements
+- **Time in weeks**: 2
+
+- **Time notes**: Consultant Finish Specifcation Request Approval from Tead Lead
+
+- **Usage notes**:
+  - All new development request are created in stage. 
+  - Each task required review from your Coach/Teal lader/Task reviwer, so as your task is ready log note and tag reponsible to reviews the task
+
+- **Send email or log note**:
+
+  - Log note:
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specification Reviewer
+
+- **Task color**:
+
+  - **Grey**: Functional consultant is working on requirements specification and not ready for review.
+
+  - **Red**: The requirements specification has been updated and ready for reviewing by responsible review.
+
+  - **Green**: Responsible has approved the development and Technical team will review this now.
+
+- **Resulting Stages**: 
+  - If approved => Scoping 
+
+  - Otherwise => Cancelled
+
+- **Billing to customer**: None
+
+# Tech review
+- **Time in weeks** : 1
+
+- **Time notes**: May take longer if we need more details or followup form Consultant
+
+- **Usage notes**: 
+  - This stage can be used by technical reviewer for putting task in this stage while they are reviewing it and gathering additional information
+  - Consultant will require to followup on required subjects asked
+
+- **Send email or log note**:
+
+  - Log note: [PSUST-LN01] Task Estimate Template (Use for internal note only)
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consultant (Reviewer on task)
+  - **PS Technical**: Technical Specification Reviewer
+
+- **Template color**:
+
+  - **Grey**: Technical Spec Reviewer
+
+  - **Red**: Blocked Need more details
+
+  - **Green**: Hours estimate is given and task is good for moving on scoping with LN01
+
+- **Resulting Stages**:
+  - If Reviewed => Scoping
+  - Otherwise => Cancelled
+
+- **Billing to customer**: None
+
+# Scoping
+- **Time in weeks** : 8
+
+- **Time notes**: If no update in eight week task will be cancelled
+
+- **Usage notes**:
+
+  - Stage is used to give time to customer on making decision that if they want move ahead with development or not.
+  - Once task has been estimated in stage 'Requirements' the task will be moved to this stage. 
+  - The task will be staged for 4 to 6 weeks and and if task is no update during this them the request of development will be closed.
+  - When a request is cancelled , the initial planned hours will be set to zero so parent task will not show change of hours.
+  - Such cancelled request can be always re-open; if their is no change in specification then old estimate of hours is till valid and can be moved Scoping again and if their change in spec start at requirements stage."
+
+- **Send email or log note**:
+
+  - Log note:
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specifcation Reviwer
+
+- **Template color**:
+
+  - **Grey**:
+
+  - **Red**:
+
+  - **Green**:
+
+- **Resulting Stages**:
+
+- **Billing to customer**:
+
+# Planning
+- **Time in weeks** : 
+
+- **Time notes**: 
+
+- **Usage notes**:
+
+- **Send email or log note**:
+
+  - Log note:
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specifcation Reviwer
+
+- **Template color**:
+
+  - **Grey**:
+
+  - **Red**:
+
+  - **Green**:
+
+- **Resulting Stages**:
+
+- **Billing to customer**:
+
+# Development
+- **Time in weeks** : 
+
+- **Time notes**: 
+
+- **Usage notes**:
+
+- **Send email or log note**:
+
+  - Log note:
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specifcation Reviwer
+
+- **Template color**:
+
+  - **Grey**:
+
+  - **Red**:
+
+  - **Green**:
+
+- **Resulting Stages**:
+
+- **Billing to customer**:
+
+# UAT
+- **Time in weeks** : 
+
+- **Time notes**: 
+
+- **Usage notes**:
+
+- **Send email or log note**:
+
+  - Log note:
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specifcation Reviwer
+
+- **Template color**:
+
+  - **Grey**:
+
+  - **Red**:
+
+  - **Green**:
+
+- **Resulting Stages**:
+
+- **Billing to customer**:
+
+# Deployed
+- **Time in weeks** : 
+
+- **Time notes**: 
+
+- **Usage notes**:
+
+- **Send email or log note**:
+
+  - Log note:
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specifcation Reviwer
+
+- **Template color**:
+
+  - **Grey**:
+
+  - **Red**:
+
+  - **Green**:
+
+- **Resulting Stages**:
+
+- **Billing to customer**:
+
+# Done
+- **Time in weeks** : 
+
+- **Time notes**: 
+
+- **Usage notes**:
+
+- **Send email or log note**:
+
+  - Log note:
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specifcation Reviwer
+
+- **Template color**:
+
+  - **Grey**:
+
+  - **Red**:
+
+  - **Green**:
+
+- **Resulting Stages**:
+
+- **Billing to customer**:
+
+# Cancelled
+- **Time in weeks** : 
+
+- **Time notes**: 
+
+- **Usage notes**:
+
+- **Send email or log note**:
+
+  - Log note:
+
+  - Send to Customer:
+
+- **Responsible**:
+  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specifcation Reviwer
+
+- **Template color**:
+
+  - **Grey**:
+
+  - **Red**:
+
+  - **Green**:
+
+- **Resulting Stages**:
+
+- **Billing to customer**:
