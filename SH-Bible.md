@@ -41,6 +41,12 @@ Do not create a new repository from the SH project creation page, always make a 
 ### Creating a repository for SH Projects
 1. Go to [Odoo (PS)](github.com/odoo-ps) and click on "New"
 2. You can either create the repo from the ground up or by selecting the template `odoo-ps/psus-sh-template`
+  * Creating the repository from SH template:
+    1. Select the `odoo-ps/psus-sh-template`
+      a. By default this template has the requirements.txt file, a simple readme, gitignore and a staging branch called 'sandbox'. If you want to get the staging branch when creating the repo, select the _include all branches_ checkbox.
+    2. Go to Settings/Collaborators/Add Team and add PSUS (US PSUS Team), give them “admin” access. 
+    3. If you need to add staging branches, just go to the branches menu on the repo, type the name of your new staging branch and click on create.
+        a. Tip: Before creating the branches, edit the readme file to display the staging branches names, so that you don't have to edit the readme files from each branch.
   * Creating the repository from the ground up:
     1. Create a repo named “psus-companyname”
       a. Repo settings: Private repo, initialize with readme, and add .gitignore for Python. 
@@ -48,6 +54,7 @@ Do not create a new repository from the SH project creation page, always make a 
     3. In the production branch add requirements.txt (can be empty to start with), copy over contents into readme.md.
     4. Go to the branches menu on the repository, and click on "See all branches", there you can rename the "main" branch to "production" (Recommended).
     5. Once the branch is renamed, you can go to the branches menu on the repository and type "sandbox" and click on "Create from production", you should do this for all the remaining staging branches for the customer.
+3. Once you have the repository created you can go ahead and create the SH project.
 
 # Developments (Customizations)
 ## Adding yourself to the SH project
