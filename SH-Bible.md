@@ -36,6 +36,19 @@ It is the BSA's responsibility to educate customers on how these branches are ma
 
 # Creating a new SH Project
 [Creating a new SH Project](https://docs.google.com/document/d/1uXA_GnHJwtv6A8l0XAGJle1a3j43Cex_tMATHL2oAQU/edit#)
+## Creating an Odoo-managed SH Project
+Do not create a new repository from the SH project creation page, always make a repository beforehand and click on "Link yo existing repo", to select your previously created repo.
+### Creating a repository for SH Projects
+1. Go to [Odoo (PS)](github.com/odoo-ps) and click on "New"
+2. You can either create the repo from the ground up or by selecting the template `odoo-ps/psus-sh-template`
+  * Creating the repository from the ground up:
+    1. Create a repo named “psus-companyname”
+      a. Repo settings: Private repo, initialize with readme, and add .gitignore for Python. 
+    2. Go to Settings/Collaborators/Add Team and add PSUS (US PSUS Team), give them “admin” access. 
+    3. In the production branch add requirements.txt (can be empty to start with), copy over contents into readme.md.
+    4. Go to the branches menu on the repository, and click on "See all branches", there you can rename the "main" branch to "production" (Recommended).
+    5. Once the branch is renamed, you can go to the branches menu on the repository and type "sandbox" and click on "Create from production", you should do this for all the remaining staging branches for the customer.
+
 # Developments (Customizations)
 ## Adding yourself to the SH project
 * Go to the db’s support page: <business_url>/_odoo/support using incognito (or similar based on browser) 
