@@ -181,4 +181,138 @@ Additional Reference:
     - Video demo on next slide demonstrate how to create a request
   - When creating Upgrade request make sure no parent task is set, if you will set quickstart parent task then you will see false billing hours on task
 
-[]()
+- [How to create a maintenance request for existing development](https://youtu.be/UGzavmOCquc)
+
+#### Upgrade vs Migration 
+
+| Upgrade | Migration |
+| ---- | ---- |
+| switching to newer version of Odoo < br/> If the databse contains custom modules it is a two step process <br/> 1. Standard Database Upgrade < br /> 2. Custom code upgrade | Moving from another System/ERP to Odoo |
+
+#### Code Upgrade 
+Process Leader: Keyur Gajjar (kga@odoo.com)
+
+- Code Upgrade covers upgrade of the code to newer version of Odoo based on specification on the tasks under project PSUS - Tech Quickstart and paying maintenance actively.
+  - If target version has some feature dropped/removed and If technical team used those feature in development then developers will try their best to make it compatible to the target version.
+  - It may require success pack hours in order to re-engineer the initially developed solution.
+- Pay attention to following :
+  - Include URLs reference of all development task(s) from PSUS - Tech Quickstart that will needs to be upgraded.
+  - Code upgrade will be done with target standard odoo version before it can be tested with upgraded database.
+  - Request code upgrade at the same time of requesting test upgrade.
+  - Code upgrade has about 4 to 5 week of lead time before one can start working on it.
+
+##### What if the customer is not paying Maintenance for a PSUS development?
+If customer is not paying maintenance fee ($5/Hour) or LOC MRR, then it’s not covered under Maintenance, hence we can not provide the code upgrade service. 
+**Customer has the following options in that case:**
+- Customer can do the upgrade themselves
+- Customer can work with a Partner to upgrade
+- If the Customer wants PSUS team to upgrade, they will have to pay LOC maintenance for the past missing months and also agree to pay LOC maintenance in the future
+  - Ref: [Odoo Enterprise Standard Charges](https://www.odoo.com/documentation/master/legal/terms/enterprise.html#standard-charges)
+- If the request is from Partner, then we can provide this service using partner’s Success Pack
+  - No Maintenance will be required
+  - No Estimate of hours needed will be given, hours to upgrade the code can vary
+
+#### How to start code upgrade request 
+- Create a task in PSUS - Maintenance by making a copy of the following template task : [[CODE UPGRADE TEMPLATE][TRIGRAM] Customer Name : vXX.X(platform) to vYY.Y(platform)](https://www.odoo.com/web?debug=true#id=2496020&cids=3&menu_id=4720&action=333&active_id=3137&model=project.task&view_type=form)                   
+- Task title should follow the following naming conventions :
+  - [TRIGRAM] Customer Name : vXX.X(platform) to vYY.Y(platform)  
+    - i.e. [KGA] Tap Electronics : v12.0 (SH) to v15.0 (SH)
+  - [Video demo]()
+- When creating Upgrade request make sure no parent task is set, if you will set quickstart parent task then you will see false billing hours on task
+
+### Code review 
+
+- If customer doesn’t have code developed from Odoo Inc. but from Partner or have added 3PAS and want PSUS to upgrade, then they will need to pay past 12 months of MRR upfront.
+  - Events that result in this situation.
+    - Partner goes AWOL.(Customer still paying maintenance.)
+    - Customer wants to move to Odoo from partner
+- Primary step in this scenario to request code review for upgrade.
+- Create a task in PSUS - Maintenance by making a copy of the following template task : 
+  - [[CODE REVIEW TEMPLATE][TRI/QUADGRAM] Customer Name : Code Review & Estimate](https://www.odoo.com/web#id=2908771&cids=3&menu_id=4720&action=333&active_id=3137&model=project.task&view_type=form)
+- If we decide to upgrade based on the code review we can start upgrade only after customer pays quoted MRR for for past 12 months and agrees to actively pay it in the future.
+- For any queries regarding this you can directly contact the process leader of PSUS - Maintenance.
+
+### Technical Support (Paid)
+- Technical support requests are managed under project “PSUS - Technical Support”. 
+  - Process Leader : Brian ([brc@odoo.com](mailto:brc@odoo.com))
+- **Technical support covers**:
+  - Technical paid (success pack hours) support for partner/customers.
+  - Code Review(answering specific development related questions and code profiling (technical only)).
+  - Help expedite resolution of technical bug in development or bad data related issues.
+  - Saas to SH platform change and New SH project creation 
+    - Customers must be on an Odoo version compatible with Odoo.sh listed [here](https://www.odoo.com/documentation/15.0/administration/maintain/supported_versions.html)
+    - Customer will need to upgrade to the next supported version, if a customer is on the latest version then they will need to wait for the next LTS release i.e. 15.2 will need to wait for v16
+  - Bug Fixes where customers do not pay maintenance
+  - Partner code upgrades
+
+- **Technical support does not cover**:
+  - **Functional advice**: this is still the role of a functional consultant and if customer seeks functional advice during technical support session, it will be delegated to the respective functional consultant.
+  - **Technical Training**: Support can not be used to do any kind of technical training sessions, we have monthly technical training(Spanish/English) for this.
+  - **Live Coding sessions**: Does not cover coding on the spot with the customer, where customer requests what they want and expects developer to make it happen. Such case would be a new development request. This also includes live bug fixing. 
+  - **Specific Development Requests (change requests) or scripts**: These are considered developments and should be made in the PSUS - Tech Quickstart pipe
+  - **3PA code review and installation**: If a customer agrees to pay maintenance on this code upfront for the previous year and ongoing maintenance, the code will be reviewed in PSUS - Maintenance and charged MRR based on line of code
+
+- Saas to SH Migrations Policy as of May 2021:
+(Only Available For Long Term Support Versions)
+  - Option 1: The PSUS Technical Team can create the SH project and move the database from Saas to SH but the customer needs to agree to these conditions:
+    - Customer will NOT have access to the SH project and Github Repository
+    - PSUS Technical Team will maintain all aspects of the project and repository
+    - Third Party App [policy](https://docs.google.com/document/d/1SAGTe5ql0bqsuV_9cSPvbIk-xjz66RcfLY4dWf-Pghc/edit#heading=h.bdgsb4dun3wx) 
+  - Option 2: The PSUS Technical Team can move the database from Saas to SH but the customer needs to:
+    - Create the SH Project and Github Repository themselves
+    - Provide the Saas database URL and new SH project database URL
+    - Understand the PSUS Technical Team will be hands off for everything else (no assistance with 3PA installs, no assistance with creating/managing github, etc.)
+    - Custom developments will not be done by PSUS Team
+  - Option 3: The PSUS Technical Team can create the SH Project and Github without a Saas to SH change but the customer needs to agree to these conditions:
+    - Customer will NOT have access to the SH project and Github Repository
+    - PSUS Technical Team will maintain all aspects of the project and repository
+    - Third Party App [policy](https://docs.google.com/document/d/1SAGTe5ql0bqsuV_9cSPvbIk-xjz66RcfLY4dWf-Pghc/edit#heading=h.bdgsb4dun3wx)
+
+Necessary information to be placed in the description
+- Option: 
+- Saas Database URL(Only if customer chooses option 1 or 2): 
+- Odoo Account Email(Only  if customer chooses option 1 or 2; database is tied to this email): 
+- SH Project or Database URL(Only if customer chooses option 2):
+- Target Odoo Version (LTS Only [Editions](https://www.odoo.com/documentation/15.0/administration/maintain/supported_versions.html)):
+
+Pay attention to the following:
+- Get the list of questions and topics that need to be discussed before hand(earlier the better), this will help the developer prepare.
+- Include only technical questions for the developer. Ideally, create bullet points, or a numbered list.
+- Specify if a call request is in Spanish. We can delegate the resources to assist. 
+
+##### How to for technical support request:
+- Create a task under “PSUS - Technical Support” by making a copy of one of the following template tasks: 
+  - [[CALL TEMPLATE] [TRIGRAM] Customer Name : Request Title](https://www.odoo.com/web?debug=1#id=2695344&cids=3&menu_id=4720&action=333&active_id=1415&model=project.task&view_type=form)
+  - [[Template: Saas to SH] [TRIGRAM] Customer Name : SaaS to SH Platform Migration](https://www.odoo.com/web?debug=1#id=2760691&cids=3&menu_id=4720&action=333&active_id=1415&model=project.task&view_type=form)
+- Make sure Customer, Sale Order Line, Parent Task(Quickstart Project), and Subscription are filled out under the “Extra Info” tab on the task. 
+- Task title should follow the following naming conventions:
+  - [TRIGRAM] Customer Name : Request Title
+
+- All technical support request **must** have following field configured: 
+  - Customer (partner_id)
+  - Sales Order Item (sale_line_id)
+  - Extra Info > Parent Task (parent_id)
+  - Extra Info > Subscription (mnt_subscription_id)
+
+- If any of above fields are not configure then, support request will not be processed and we will have to ask who is responsible to complete filling these details first. 
+- But, if you followed the task creation from your Quickstart task (as explained previous slide or in next slide) then this field will be auto filled and you do not have to-do anything.
+- If customer do not have active success pack hours then please send request to https://www.odoo.com/help
+
+- Technical Support has no maintenance fee or estimate and it will deduct a one-time hour(s) from success pack by entering timesheet in the support task.
+
+- For each new request please create new task, if task is done then do not follow-up on it, if follow up is not related.
+
+[How to create a technical support request from Technical Support Template](https://www.youtube.com/watch?v=S0Ws6AuqP0M)
+
+[PSUS Tech Request Flow](https://drive.google.com/file/d/1yPMK3ySdJxEP84ObXdg6yks-4iZ1r7kD/view)
+
+[How to submit technical requests checklist](https://docs.google.com/document/d/1VGImxkH4enrwVPM_g_AJzGku1K_KMHj5nCvemKT0aWE/edit?usp=sharing)
+
+[Development Policy(Odoo.sh) and FAQ](https://docs.google.com/document/d/1LUimi1PFDOrK0SPxZXLPLyaWXedBd7NwAv9nkT6XVyI/edit?usp=sharing)
+
+[Development Lead Time Explained](https://docs.google.com/document/d/1ZrcIXuZkulV6nPDb5CGZ1zVu_u6LK4KMXEQXM5mMTdM/edit?usp=sharing)
+
+
+
+
+
