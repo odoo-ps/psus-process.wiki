@@ -187,7 +187,7 @@ Additional Reference:
 
 | Upgrade | Migration |
 | ---- | ---- |
-| switching to newer version of Odoo < br/> If the databse contains custom modules it is a two step process <br/> 1. Standard Database Upgrade < br /> 2. Custom code upgrade | Moving from another System/ERP to Odoo |
+| - Switching to newer version of Odoo <br> If the databse contains custom modules it is a two step process <br> 1. Standard Database Upgrade <br> 2. Custom code upgrade | - Moving from another System/ERP to Odoo |
 
 #### Code Upgrade 
 Process Leader: Keyur Gajjar (kga@odoo.com)
