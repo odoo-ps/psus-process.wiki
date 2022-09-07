@@ -26,10 +26,11 @@
 [3PA Install Steps](https://github.com/odoo-ps/psus-process/wiki/3PA-Install-Steps) <br/>
 [Technical Support Guide](https://github.com/odoo-ps/psus-process/wiki/Technical-Support-Guide) <br/>
 [Transfer branch to customer (SaaS](https://github.com/odoo-ps/psus-process/wiki/Transfer-branch-from-ps-custom-to-psus-custom) <br />
-[Transfer repo to suctomer (SH)](https://github.com/odoo-ps/psus-process/wiki/Transferin-SH-Github-from-PSUS-to-Customer-Partner) <br />
+[Transfer repo to customer (SH)](https://github.com/odoo-ps/psus-process/wiki/Transferin-SH-Github-from-PSUS-to-Customer-Partner) <br />
 
 ### Maintenance (kga)
 [Code Upgrade Process](https://github.com/odoo-ps/psus-process/wiki/Code-Upgrade-Process) <br/>
+[]
 
 ### Pre-Sales (bmu)
 
