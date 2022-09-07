@@ -1,27 +1,23 @@
 # Requirements
 - **Time in weeks**: 2
 
-- **Time notes**: Consultant Finish Specifcation Request Approval from Tead Lead
+- **Time notes**: 
+  - Consultant Finished Specification 
+  - Request Approval from Team Lead
 
 - **Usage notes**:
-  - All new development request are created in stage. 
-  - Each task required review from your Coach/Teal lader/Task reviwer, so as your task is ready log note and tag reponsible to reviews the task
-
-- **Send email or log note**:
-
-  - Log note:
-
-  - Send to Customer:
+  - All new development request are created in this stage. 
+  - Each task requires review from your Coach/Team Leader/Task reviewer, so while your task is ready log note and tag the one responsible to review the task
 
 - **Responsible**:
-  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
+  - **PS functional**: Consultant and Consultant's Coach /  Team Leader 
   - **PS Technical**: Technical Specification Reviewer
 
 - **Task color**:
 
   - **Grey**: Functional consultant is working on requirements specification and not ready for review.
 
-  - **Red**: The requirements specification has been updated and ready for reviewing by responsible review.
+  - **Red**: The requirements specification has been updated and ready for reviewing by responsible.
 
   - **Green**: Responsible has approved the development and Technical team will review this now.
 
@@ -39,7 +35,7 @@
 
 - **Usage notes**: 
   - This stage can be used by technical reviewer for putting task in this stage while they are reviewing it and gathering additional information
-  - Consultant will require to followup on required subjects asked
+  - Consultant will need to followup on required subjects asked
 
 - **Send email or log note**:
 
@@ -210,30 +206,39 @@
 
   - **Grey**: Customer is doing user accpetance testing .
 
-  - **Red**:
+  - **Red**: Task is blocked and requires attention from TL (Functioanl/Technical)
 
   - **Green**:
 
+    - Task has been passed the UAT from customers end and ready for deploying.
+    - Upon receipt of approvel consultant will mark such taks to green, indicating task is ready for deploying.
+
 - **Resulting Stages**:
 
-- **Billing to customer**:
+  - After Six week  => UAT (Billed)
+  - If rejected => Cancelled
+
+- **Billing to customer**: Amount hours spent will be takes from success pack hours based on time sheet entered ( if more adjustment are required)
 
 # Deployed
 - **Time in weeks** : 
 
-- **Time notes**: 
+- **Time notes**:  Devlepoment is dployed in prodction and we can add mainttnance to subscirption 
 
 - **Usage notes**:
+
+  - Stage is used to park task when develpoment are deployed in proudction.
+  - Within week task wil be moved to Done and maintanntaace will be added."
 
 - **Send email or log note**:
 
   - Log note:
 
-  - Send to Customer:
+  - Send to Customer: [PSUST-C04] Your development has been deployed in production
 
 - **Responsible**:
-  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
-  - **PS Technical**: Technical Specifcation Reviwer
+  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader
+  - **PS Technical**: Project Leader 
 
 - **Template color**:
 
@@ -244,6 +249,7 @@
   - **Green**:
 
 - **Resulting Stages**:
+  - Deployed => Done
 
 - **Billing to customer**:
 
@@ -254,6 +260,14 @@
 
 - **Usage notes**:
 
+  - Task ha reached End of life cycycled.
+  - Odoo has successfully delivered what was asked. 
+
+  - Maintnance and Migration
+    - For Any future bug, functional consultant is required to create new task in ""PS - US Technical Support"" with this is in reference.
+    - For Any future feature enhancements, functional consultant is required to create new task in ""Ps - US SaaS Customization"" with this is in reference and change request.
+    - For any future version migration functional consultant is required to create new task in ""PS - US Technical Support"" with this is in reference."
+
 - **Send email or log note**:
 
   - Log note:
@@ -261,8 +275,8 @@
   - Send to Customer:
 
 - **Responsible**:
-  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
-  - **PS Technical**: Technical Specifcation Reviwer
+  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader
+  - **PS Technical**: Team Leader and Developer (Assigned on task)
 
 - **Template color**:
 
@@ -273,8 +287,10 @@
   - **Green**:
 
 - **Resulting Stages**:
+  - End of Life Cycyle 
+  - Can result in Maintanace and MIgration from here
 
-- **Billing to customer**:
+- **Billing to customer**: Maintnanace will be added by Line Of code deployed in production upon approval
 
 # Cancelled
 - **Time in weeks** : 
@@ -283,15 +299,18 @@
 
 - **Usage notes**:
 
+  - All task cancelled will be collected here.
+  - Task from cancel stage can be re-opened by putting task in requirements stage  again."
+
 - **Send email or log note**:
 
-  - Log note:
+  - Log note: [PSUST-LN03] Cancel development request  (Use for internal note only)
 
   - Send to Customer:
 
 - **Responsible**:
-  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
-  - **PS Technical**: Technical Specifcation Reviwer
+  - **PS functional**: Consultant (Reviewer on task) or Coach (Parent Task Reviewer) or Team Leader
+  - **PS Technical**: Developer (Assigned on task) or Team Leader
 
 - **Template color**:
 
@@ -303,4 +322,7 @@
 
 - **Resulting Stages**:
 
-- **Billing to customer**:
+  - End of Life Cycle 
+  - If customer wants it now then => Requirements"
+
+- **Billing to customer**: None
