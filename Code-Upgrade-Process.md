@@ -8,7 +8,6 @@ SAAS
 * If the code is in more than one branch, keep the latest code of every particular module. **ADVISE:** Merge them into one unique branch for that customer in that version.
 * For upgrades from SAAS to SAAS: 
 If the branch is on **/odoo/ps-custom** move it to **/odoo-ps/psbe-custom**.Example on how to do it [here](https://github.com/odoo-ps/psus-process/wiki/Transfer-branch-from-ps-custom-to-psus-custom).
-* For upgrades from SAAS to SH: Follow [this steps](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#test-phase) to move the branch into a new repo and create the new SH project.
 
 SH
 * The code should be on a repo in https://github.com/odoo-ps
@@ -25,7 +24,7 @@ You can find it on the Odoo SH project page.
     * Gather all the development tasks for the customer.
     * Understand functional requirements. Figure out what has been added in standard.
     * Request access to GitHub repo of project in case of **SH**.
-3. Request migrated database.
+3. Request upgraded database.
     * Check the upgrade request status on https://upgrade.odoo.com for customer using 
       their enterprise code.
     * If the request process done successfully. Download it.
@@ -36,8 +35,8 @@ You can find it on the Odoo SH project page.
     2. Check __manifest__ for dependencies and module version.
         * Add/Remove dependencies based on the changes in new version.
         * Upgrade module version.
-            > Version convetion: ODOO_MAJOR.ODOO_MINOR.MODULE_MAJOR.MODULE_MINOR.BUGFIX.
-            > It should look like: **15.0**.1.0.0 where 15.0 describes full odoo version and 1.0.0 is the module version.
+            > Version convention: MODULE_MAJOR.MODULE_MINOR.BUGFIX. <br/>
+            > Example change: 1.0.0 -> 1.**1**.0
     3. Saas to SH code migration:
         1.  Convert fields and models from XML to PY.
             * Create a _model.py_ file for every new model or standard model that has fields added.
@@ -51,6 +50,10 @@ You can find it on the Odoo SH project page.
             * Pay attention, some Server Actions could have been created to update every model record after a development and might not be 
 required anymore.
             * Migrate Server Actions not declared in the modules if referenced in views/code.
+            * When converting xml modules to python, module should be set as imported = False.
+            ```sql
+                UPDATE ir_module_module SET imported = False WHERE name = my_module
+             ```
     1. Check **views**:
         * If views are declared in a single file, divide the file into separate files (one file for every model that it contains).
         * For inherited views, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
