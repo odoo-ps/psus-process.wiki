@@ -80,7 +80,7 @@
 
 - **Send email or log note**:
 
-  - Log note:
+  - Log note: [PSUST-LN02] Scoping Estaimate Reminder (Use for internal note only)
 
   - Send to Customer:
 
@@ -90,73 +90,101 @@
 
 - **Template color**:
 
-  - **Grey**:
+  - **Grey**: Customer is working on decision making (weather this development will fit in project scope or not)
 
   - **Red**:
+    - Something is wrong and requires attention from Customer or Functional Consultant.
+    - The PS Technical reposible will move task to this state and will let consultant know via chatter communication
 
-  - **Green**:
+  - **Green**: Task is ready for development. When consultant here back from customer and if task is approved then, the consulant should mark is green indicating task is ready  for development
 
 - **Resulting Stages**:
+  - If approved => Planning
+  - Otherwise => Cancelled
 
-- **Billing to customer**:
+- **Billing to customer**: 11
 
 # Planning
-- **Time in weeks** : 
+- **Time in weeks** : 2
 
-- **Time notes**: 
+- **Time notes**: Depending on Lead time and size of development this may takes longer or shorter
 
 - **Usage notes**:
+  - Stage is used for queuing all the development before a devleoper from technical team start working on this.
+  - Usual lead time here  is 1 to 2 weeks but this may vary if we have too many thing going on at once.
+
+
+  - Note that requirments specifciation is now frozen to what has been sent to customer in email and no new change request will be accepted, and if their is change request before we start development then we will estiamte and will sart from reuirments stage and will go thourgh approval.
 
 - **Send email or log note**:
 
-  - Log note:
+  - Log note: [PSUST-LN06] Task Moved to Planning Template (Use for internal note only)
 
-  - Send to Customer:
+  - Send to Customer: [PSUST-C01] Your request for development has been created
 
 - **Responsible**:
-  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
-  - **PS Technical**: Technical Specifcation Reviwer
+  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader 
+  - **PS Technical**: Developer (Assigned on task) or Team Leader
 
 - **Template color**:
 
-  - **Grey**:
+  - **Grey**: Task is ready for development and requires planning action.
 
   - **Red**:
+    - Requires attention from Customer or Functional Consultant. 
+    - The PS Technical reposible will move task to this state and will let consultant know via chatter communication.
 
   - **Green**:
+    - Task has been added to the development queue and developer will pick task bassed on thier avaliblity and workload.
+    - When task is planned the functinal consulant and customer will be notified by email which will include hours and the final specification.
 
 - **Resulting Stages**:
 
-- **Billing to customer**:
+  - If approved => Development
+  - Otherwise => Cancelled
+
+- **Billing to customer**: None
 
 # Development
-- **Time in weeks** : 
+- **Time in weeks** : ~
 
-- **Time notes**: 
+- **Time notes**: As long as development requires based on estiamated time and developer planning
 
 - **Usage notes**:
+
+  - All Active feature development that all developer working can be seen here.
+  - Development will not be ready at given hours estimate in time frame as developler has many other work they work in preallel so they plan their work according.
+
+  - Note that requirments specifciation is now frozen now, no new change request or scope screep will be accpected any more, for new requirments please start new teask."
 
 - **Send email or log note**:
 
   - Log note:
 
-  - Send to Customer:
+  - Send to Customer: [PSUST-C02]  Your development has started
 
 - **Responsible**:
-  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
-  - **PS Technical**: Technical Specifcation Reviwer
+  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader
+  - **PS Technical**: Developer (Assigned on task)
 
 - **Template color**:
 
   - **Grey**:
+    - Developer is workign on develpoing the feature.
+    - When a task is moved to this stage, the developer will notify functioanl conultnat and customer with email suggesting that the development has been stated.
 
   - **Red**:
+    - Task is blocked and requires more details from the customer or consultant.
+    - Developer will notify functional reposible about this."
 
   - **Green**:
+    - Development is ready for UAT  and task can be moved to Functioanl Review stage now.
+    - when task ready developer will notify functioanl conultnat and customer with email that ask is ready for testing with URL of instnace wehre it can be tested."
 
 - **Resulting Stages**:
+  - When ready => UAT
 
-- **Billing to customer**:
+- **Billing to customer**: Amount hours spent will be takes from sucess pack hours based on timesheet entered.
 
 # UAT
 - **Time in weeks** : 
