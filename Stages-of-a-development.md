@@ -187,25 +187,28 @@
 - **Billing to customer**: Amount hours spent will be takes from sucess pack hours based on timesheet entered.
 
 # UAT
-- **Time in weeks** : 
+- **Time in weeks** : 6
 
-- **Time notes**: 
+- **Time notes**: If development not tested in 6 weeks then MRR wil be added manaully
 
 - **Usage notes**:
 
+  - Stage is used to the stage task which are under user acceptance testing.
+  - This stage is time sensative, after six week for life in functioanl reiview the such task will be moved to the UAT(Billed)  stage adding maitiance fee ($5 per hours per month ) for totla hours spend on task.
+
 - **Send email or log note**:
 
-  - Log note:
+  - Log note: 
 
-  - Send to Customer:
+  - Send to Customer: [PSUST-C03]  Your development is ready for user acceptance testing (UAT)
 
 - **Responsible**:
-  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
-  - **PS Technical**: Technical Specifcation Reviwer
+  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader 
+  - **PS Technical**: Developer (Assigned on task)
 
 - **Template color**:
 
-  - **Grey**:
+  - **Grey**: Customer is doing user accpetance testing .
 
   - **Red**:
 
