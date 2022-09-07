@@ -47,7 +47,7 @@
   - **PS functional**: Consultant (Reviewer on task)
   - **PS Technical**: Technical Specification Reviewer
 
-- **Template color**:
+- **Task color**:
 
   - **Grey**: Technical Spec Reviewer
 
@@ -76,23 +76,23 @@
 
 - **Send email or log note**:
 
-  - Log note: [PSUST-LN02] Scoping Estaimate Reminder (Use for internal note only)
+  - Log note: [PSUST-LN02] Scoping Estimate Reminder (Use for internal note only)
 
   - Send to Customer:
 
 - **Responsible**:
-  - **PS functional**: Consulant and Consulant's Coach /  Team Leader 
-  - **PS Technical**: Technical Specifcation Reviwer
+  - **PS functional**: Consultant and Consultant's Coach /  Team Leader 
+  - **PS Technical**: Technical Specification Reviewer
 
-- **Template color**:
+- **Task color**:
 
   - **Grey**: Customer is working on decision making (weather this development will fit in project scope or not)
 
   - **Red**:
     - Something is wrong and requires attention from Customer or Functional Consultant.
-    - The PS Technical reposible will move task to this state and will let consultant know via chatter communication
+    - The PS Technical responsible will move task to this state and will let consultant know via chatter communication
 
-  - **Green**: Task is ready for development. When consultant here back from customer and if task is approved then, the consulant should mark is green indicating task is ready  for development
+  - **Green**: Task is ready for development. When consultant here back from customer and if task is approved then, the consultant should mark is green indicating task is ready  for development
 
 - **Resulting Stages**:
   - If approved => Planning
@@ -106,11 +106,11 @@
 - **Time notes**: Depending on Lead time and size of development this may takes longer or shorter
 
 - **Usage notes**:
-  - Stage is used for queuing all the development before a devleoper from technical team start working on this.
+  - Stage is used for queuing all the development before a developer from technical team start working on this.
   - Usual lead time here  is 1 to 2 weeks but this may vary if we have too many thing going on at once.
 
 
-  - Note that requirments specifciation is now frozen to what has been sent to customer in email and no new change request will be accepted, and if their is change request before we start development then we will estiamte and will sart from reuirments stage and will go thourgh approval.
+  - Note that requirements specification is now frozen to what has been sent to customer in email and no new change request will be accepted, and if their is change request before we start development then we will estimate and will start from requirements stage and will go through approval.
 
 - **Send email or log note**:
 
@@ -119,20 +119,20 @@
   - Send to Customer: [PSUST-C01] Your request for development has been created
 
 - **Responsible**:
-  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader 
+  - **PS functional**: Consultant (Reviewer on task) or Coach (Parent Task Reviewer) or Team Leader 
   - **PS Technical**: Developer (Assigned on task) or Team Leader
 
-- **Template color**:
+- **Task color**:
 
   - **Grey**: Task is ready for development and requires planning action.
 
   - **Red**:
     - Requires attention from Customer or Functional Consultant. 
-    - The PS Technical reposible will move task to this state and will let consultant know via chatter communication.
+    - The PS Technical responsible will move task to this state and will let consultant know via chatter communication.
 
   - **Green**:
-    - Task has been added to the development queue and developer will pick task bassed on thier avaliblity and workload.
-    - When task is planned the functinal consulant and customer will be notified by email which will include hours and the final specification.
+    - Task has been added to the development queue and developer will pick task based on their availablity and workload.
+    - When task is planned the functional consultant and customer will be notified by email which will include hours and the final specification.
 
 - **Resulting Stages**:
 
@@ -144,14 +144,14 @@
 # Development
 - **Time in weeks** : ~
 
-- **Time notes**: As long as development requires based on estiamated time and developer planning
+- **Time notes**: As long as development requires based on estimated time and developer planning
 
 - **Usage notes**:
 
   - All Active feature development that all developer working can be seen here.
-  - Development will not be ready at given hours estimate in time frame as developler has many other work they work in preallel so they plan their work according.
+  - Development will not be ready at given hours estimate in time frame as developer has many other work they work in parallel so they plan their work according.
 
-  - Note that requirments specifciation is now frozen now, no new change request or scope screep will be accpected any more, for new requirments please start new teask."
+  - Note that requirements specification is now frozen now, no new change request or scope screep will be accepted any more, for new requirements please start new task."
 
 - **Send email or log note**:
 
@@ -160,37 +160,37 @@
   - Send to Customer: [PSUST-C02]  Your development has started
 
 - **Responsible**:
-  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader
+  - **PS functional**: Consultant (Reviewer on task) or Coach (Parent Task Reviewer) or Team Leader
   - **PS Technical**: Developer (Assigned on task)
 
-- **Template color**:
+- **Task color**:
 
   - **Grey**:
-    - Developer is workign on develpoing the feature.
-    - When a task is moved to this stage, the developer will notify functioanl conultnat and customer with email suggesting that the development has been stated.
+    - Developer is working on developing the feature.
+    - When a task is moved to this stage, the developer will notify functional consultant and customer with email suggesting that the development has been stated.
 
   - **Red**:
     - Task is blocked and requires more details from the customer or consultant.
-    - Developer will notify functional reposible about this."
+    - Developer will notify functional responsible about this."
 
   - **Green**:
-    - Development is ready for UAT  and task can be moved to Functioanl Review stage now.
-    - when task ready developer will notify functioanl conultnat and customer with email that ask is ready for testing with URL of instnace wehre it can be tested."
+    - Development is ready for UAT  and task can be moved to Functional Review stage now.
+    - when task ready developer will notify functional consultant and customer with email that ask is ready for testing with URL of instance where it can be tested."
 
 - **Resulting Stages**:
   - When ready => UAT
 
-- **Billing to customer**: Amount hours spent will be takes from sucess pack hours based on timesheet entered.
+- **Billing to customer**: Amount hours spent will be takes from success pack hours based on time sheet entered.
 
 # UAT
 - **Time in weeks** : 6
 
-- **Time notes**: If development not tested in 6 weeks then MRR wil be added manaully
+- **Time notes**: If development not tested in 6 weeks then MRR will be added manually
 
 - **Usage notes**:
 
   - Stage is used to the stage task which are under user acceptance testing.
-  - This stage is time sensative, after six week for life in functioanl reiview the such task will be moved to the UAT(Billed)  stage adding maitiance fee ($5 per hours per month ) for totla hours spend on task.
+  - This stage is time sensitive, after six week for life in functional review the such task will be moved to the UAT(Billed)  stage adding maintenance fee ($5 per hours per month ) for total hours spend on task.
 
 - **Send email or log note**:
 
@@ -199,19 +199,19 @@
   - Send to Customer: [PSUST-C03]  Your development is ready for user acceptance testing (UAT)
 
 - **Responsible**:
-  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader 
+  - **PS functional**: Consultant (Reviewer on task) or Coach (Parent Task Reviewer) or Team Leader 
   - **PS Technical**: Developer (Assigned on task)
 
-- **Template color**:
+- **Task color**:
 
-  - **Grey**: Customer is doing user accpetance testing .
+  - **Grey**: Customer is doing user acceptance testing .
 
-  - **Red**: Task is blocked and requires attention from TL (Functioanl/Technical)
+  - **Red**: Task is blocked and requires attention from TL (Functional/Technical)
 
   - **Green**:
 
     - Task has been passed the UAT from customers end and ready for deploying.
-    - Upon receipt of approvel consultant will mark such taks to green, indicating task is ready for deploying.
+    - Upon receipt of approval consultant will mark such task to green, indicating task is ready for deploying.
 
 - **Resulting Stages**:
 
@@ -223,12 +223,12 @@
 # Deployed
 - **Time in weeks** : 
 
-- **Time notes**:  Devlepoment is dployed in prodction and we can add mainttnance to subscirption 
+- **Time notes**:  Development is deployed in production and we can add maintenance to subscription 
 
 - **Usage notes**:
 
-  - Stage is used to park task when develpoment are deployed in proudction.
-  - Within week task wil be moved to Done and maintanntaace will be added."
+  - Stage is used to park task when development are deployed in production.
+  - Within week task will be moved to Done and maintenance will be added."
 
 - **Send email or log note**:
 
@@ -237,65 +237,36 @@
   - Send to Customer: [PSUST-C04] Your development has been deployed in production
 
 - **Responsible**:
-  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader
+  - **PS functional**: Consultant (Reviewer on task) or Coach (Parent Task Reviewer) or Team Leader
   - **PS Technical**: Project Leader 
 
-- **Template color**:
-
-  - **Grey**:
-
-  - **Red**:
-
-  - **Green**:
 
 - **Resulting Stages**:
   - Deployed => Done
 
-- **Billing to customer**:
-
 # Done
-- **Time in weeks** : 
-
-- **Time notes**: 
 
 - **Usage notes**:
 
-  - Task ha reached End of life cycycled.
+  - Task ha reached End of life cycled.
   - Odoo has successfully delivered what was asked. 
 
-  - Maintnance and Migration
+  - Maintenance and Migration
     - For Any future bug, functional consultant is required to create new task in ""PS - US Technical Support"" with this is in reference.
     - For Any future feature enhancements, functional consultant is required to create new task in ""Ps - US SaaS Customization"" with this is in reference and change request.
-    - For any future version migration functional consultant is required to create new task in ""PS - US Technical Support"" with this is in reference."
-
-- **Send email or log note**:
-
-  - Log note:
-
-  - Send to Customer:
+    - For any future version migration functional consultant is required to create new task in ""PS - US Technical Support"" with this is in reference.
 
 - **Responsible**:
-  - **PS functional**: Consulant (Reviwer on task) or Coach (Parent Task Reviewer) or Team Leader
+  - **PS functional**: Consultant (Reviewer on task) or Coach (Parent Task Reviewer) or Team Leader
   - **PS Technical**: Team Leader and Developer (Assigned on task)
 
-- **Template color**:
-
-  - **Grey**:
-
-  - **Red**:
-
-  - **Green**:
-
 - **Resulting Stages**:
-  - End of Life Cycyle 
-  - Can result in Maintanace and MIgration from here
+  - End of Life Cycle 
+  - Can result in maintenance and migration from here
 
-- **Billing to customer**: Maintnanace will be added by Line Of code deployed in production upon approval
+- **Billing to customer**: Maintenance will be added by Line Of code deployed in production upon approval
 
 # Cancelled
-- **Time in weeks** : 
-
-- **Time notes**: 
 
 - **Usage notes**:
 
@@ -312,13 +283,6 @@
   - **PS functional**: Consultant (Reviewer on task) or Coach (Parent Task Reviewer) or Team Leader
   - **PS Technical**: Developer (Assigned on task) or Team Leader
 
-- **Template color**:
-
-  - **Grey**:
-
-  - **Red**:
-
-  - **Green**:
 
 - **Resulting Stages**:
 
