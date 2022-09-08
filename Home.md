@@ -1,1 +1,17 @@
-In this wiki you will find docs for all our processes. In the first section, and introduction to our duties and team structure. In the second section, the how of the process for each of the different projects we work on and in the last section Odoo technical information you will need.
+# PS-Techs
+
+## In this wiki you will find docs for all our processes.
+
+The documentation is divided in 3 parts.
+
+1. Our team
+
+> **What** we do?
+
+2. Our processes
+
+> **How** we do it?
+
+3. Our FAQs
+
+> List interesting stuffs to know
